@@ -8,7 +8,7 @@
   <img src="docs/assets/banner.svg" alt="A whale diving through a bioluminescent sea of dsh themes" width="800">
 </p>
 
-A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 958 entries, 36 with live in-browser previews, 925 verified against a dsh release.
+A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 959 entries, 36 with live in-browser previews, 925 verified against a dsh release.
 
 **[Open the live gallery](https://dsh.works/awesome-dsh-themes/)** — wild whales, token seas, and a little ❤️. Welcome.
 
@@ -8736,6 +8736,22 @@ dsh plugin --profile web add github:wenyixiaoqingnian/ds-mobile-skin
 ```
 
 **Repo:** [wenyixiaoqingnian/ds-mobile-skin](https://github.com/wenyixiaoqingnian/ds-mobile-skin/tree/HEAD/plugin) · **dsh:** 0.1.1-rc.2 · **Proof:** [plugin/package.json#dsh.bundle](https://github.com/wenyixiaoqingnian/ds-mobile-skin/blob/HEAD/plugin/package.json)
+
+### [DSH Obsidian Prism](https://github.com/daniei-chen/dsh-obsidian-prism)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+Obsidian+Prism&scheme=dark"><img src="https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/v0.0.7/docs/images/prism-home.jpg" width="360" alt="DSH Obsidian Prism preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+Obsidian+Prism&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+An independently maintained Obsidian Prism adaptation for DeepSeek Harness with persistent horizon effects, pixel companions and native theme settings.
+
+```sh
+dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz
+```
+
+**Repo:** [daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) · **License:** GPL-3.0-only · **dsh:** 0.2.2-rc.5
+
+*The author tested the v0.0.7 package on Windows with Harness 0.2.2-rc.5. This submission does not claim marketplace verification. Derived from RMvdesi/obsidian-prism.*
 
 ### [dsh_Rhine_Lab_theme](https://github.com/ReLuckyLucy/dsh-Rhine-Lab-theme)
 

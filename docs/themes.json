@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "themes": [
     {
       "name": "Arknights-flavor-theme",
@@ -13053,6 +13053,22 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "零一·凌界｜零一 AI 日新社专属 DSH 黑白机械终端主题，含动态数据雨与桌面入场衔接",
       "preview": "https://raw.githubusercontent.com/XiaoSiKe/zero-one-lingjie-theme/HEAD/docs/screenshots/desktop-preview.jpg"
+    },
+    {
+      "name": "DSH Obsidian Prism",
+      "repo": "daniei-chen/dsh-obsidian-prism",
+      "description": "An independently maintained Obsidian Prism adaptation for DeepSeek Harness with persistent horizon effects, pixel companions and native theme settings.",
+      "license": "GPL-3.0-only",
+      "kind": "skin",
+      "category": "skin",
+      "official": false,
+      "status": "unverified",
+      "added": "2026-12-06",
+      "lastVerified": "2026-12-06",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "notes": "The author tested the v0.0.7 package on Windows with Harness 0.2.2-rc.5. This submission does not claim marketplace verification. Derived from RMvdesi/obsidian-prism.",
+      "preview": "https://raw.githubusercontent.com/daniei-chen/dsh-obsidian-prism/v0.0.7/docs/images/prism-home.jpg",
+      "install": "dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz"
     }
   ]
 }
