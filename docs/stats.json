@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-16",
-  "themes": 958,
-  "preview": 302,
+  "updated": "2026-12-08",
+  "themes": 1085,
+  "preview": 336,
   "previewCss": 36,
   "verifiedAgainst": "0.1.1-rc.2",
   "verifiedSpread": [
     {
       "version": "0.1.1-rc.2",
-      "count": 352
+      "count": 350
     },
     {
       "version": "0.1.0-rc.6",
@@ -18,12 +18,16 @@
       "count": 136
     },
     {
+      "version": "0.2.2-rc.5",
+      "count": 130
+    },
+    {
       "version": "0.2.1-rc.5",
       "count": 100
     },
     {
       "version": "0.2.0-rc.2",
-      "count": 97
+      "count": 96
     },
     {
       "version": "0.2.1-rc.2",

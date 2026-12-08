@@ -188,7 +188,36 @@ const TOKEN = process.env.GITHUB_TOKEN ?? "";
 // Runtime: of 757 readable listed manifests, rc.5 refuses 103 and rc.1
 // refuses 100. Seven ranges that start at 0.2.2-alpha.3 or rc.1 now pass;
 // four that cap below 0.2.2 or pin earlier releases exactly now fail.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.1";
+//
+// 2026-12-08: re-read at 0.2.2-rc.5 (npm `latest` and `next` since
+// 2026-11-18, npm time 13:17:23Z, tag dsh-v0.2.2-rc.5) against 0.2.2-rc.1.
+// Token lane: styles/ declares 450 `--dsw-*` tokens where it declared 414.
+// None went away and no existing declaration changed value (the styles/ diff
+// removes no line). The 36 new ones name surfaces that components used to
+// colour themselves: cards, hover cards, the JSON tree, context-meter charts,
+// the toast action, tooltip label, guide hero, upload track, and nine
+// `--dsw-specific-sidebar-*` glass/wash/tint tokens set only under
+// `html[data-platform='darwin'] body`. All 217 rc.1 tokens with a reader still
+// have one; 13 lost some readers to the new aliases, which default to the
+// statics those components read before (`--dsw-alias-card-fill` is
+// `var(--dsw-static-neutral-50)`), so a skin that sets the static on :root or
+// body still reaches them. ThemeRuntime lane: still `export class
+// ThemeRuntime`, same package name and exports; its first snapshot now starts
+// from the host's boot palette. Install lane: plugin-compatibility.ts is
+// byte-identical (sha256 3aaddccc...); the plugin manager still refuses a
+// package without `dsh.bundle`; client/modules manifest.ts (`inject`) is
+// byte-identical. bundle-platform.ts accepts `wsl` from rc.2, and a listed
+// row now declares `dsh.bundle.platforms`, so the rule is ported below as
+// platformRefusal(). Hash lane: from rc.2 the client bundles are minified,
+// without the `dsh-css:` region comments the extraction keyed on, so
+// prefixes were read from the whole file at both tags: 127 of rc.1's 128 kept
+// (`zwW4-W_` ui-settings-account gone, six new); the 56 frozen sheets that hit
+// a live rc.1 class keep every target.
+// Runtime: of 871 readable listed manifests, rc.1 refuses 102 and rc.5
+// refuses 94: eight whose range or version list starts after rc.1 now pass,
+// none now fail. Of the 12-06 queue's 215 readable manifests, 13 pass that
+// rc.1 refused.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.5";
 
 const argv = process.argv.slice(2);
 const has = (f) => argv.includes(f);
@@ -391,10 +420,39 @@ function peerRefusal(pkg, runtime = DSH_VERSION) {
   return Object.keys(refused).length ? refused : null;
 }
 
+// From 0.2.2-alpha.2 a bundle may declare `dsh.bundle.platforms`; absent means
+// every host. `assertBundlePlatform` in packages/boot/app-boot/src/
+// bundle-platform.ts is ported here, as awesome-dsh-plugins' triage ports it.
+// A valid list that leaves the host out installs and stays inactive on that
+// host only, so it is admitted: this registry stamps a dsh version, not a
+// host. A malformed list -- not an array, empty, or a name the runtime does
+// not know, such as "windows" -- fails on every host, which is a refusal.
+// From 0.2.2-rc.2 (216b1db29e, byte-identical through rc.5) `wsl` is a known
+// name too. Ported 2026-12-08, when the first listed row declared a list
+// (yu502950715yang/dsh-use-wallpaper, `["win32"]`, valid).
+const PLATFORMS_SINCE = "0.2.2-alpha.2";
+const WSL_SINCE = "0.2.2-rc.2";
+const NODE_PLATFORMS = ["aix", "android", "darwin", "freebsd", "haiku", "linux", "openbsd", "sunos", "win32", "cygwin", "netbsd"];
+
+function platformRefusal(pkg, runtime = DSH_VERSION) {
+  const platforms = pkg?.dsh?.bundle?.platforms;
+  if (platforms === undefined || semver.lt(runtime, PLATFORMS_SINCE)) return null;
+  const known = (p) => NODE_PLATFORMS.includes(p) || (p === "wsl" && semver.gte(runtime, WSL_SINCE));
+  const valid = Array.isArray(platforms) && platforms.length > 0
+    && platforms.every((p) => typeof p === "string" && known(p));
+  return valid ? null : { "dsh.bundle.platforms": platforms };
+}
+
+// Everything dsh at `runtime` refuses this package for, or null.
+const installRefusal = (pkg, runtime = DSH_VERSION) => peerRefusal(pkg, runtime) ?? platformRefusal(pkg, runtime);
+
 // The rejection names the file and the field, because the author is the one
 // person who can fix it, and the fix is one range.
-const refusalReason = (evidence, refused) =>
-  `dsh ${DSH_VERSION} refuses to install it: ${evidence.replace(/#.*/, "")} `
+const refusalReason = (evidence, refused) => Object.hasOwn(refused, "dsh.bundle.platforms")
+  ? `dsh ${DSH_VERSION} refuses to activate it on any host: ${evidence.replace(/#.*/, "")} `
+    + `${JSON.stringify(refused)} is not a nonempty list of Node platform names or wsl `
+    + "(packages/boot/app-boot/src/bundle-platform.ts)"
+  : `dsh ${DSH_VERSION} refuses to install it: ${evidence.replace(/#.*/, "")} `
   + `${Object.keys(refused).some((k) => k.startsWith("engines")) ? "" : "peerDependencies "}`
   + `${JSON.stringify(refused)} exclude ${DSH_VERSION} `
   + "(packages/boot/app-boot/src/plugin-compatibility.ts)";
@@ -408,7 +466,7 @@ const refusalReason = (evidence, refused) =>
 // the caller may not do is stamp DSH_VERSION on it.
 function proveFromPackage(pkg, path) {
   if (!pkg) return null;
-  const refused = peerRefusal(pkg) ?? undefined;
+  const refused = installRefusal(pkg) ?? undefined;
   const proof = proveFromPackageFields(pkg, path);
   return proof ? { ...proof, refused } : null;
 }
@@ -492,7 +550,7 @@ async function proveRoot(repo) {
   };
   // A skin proven by a sheet deeper in the tree is still installed as the
   // root package, so the root's peers are the ones dsh's gate reads.
-  return { proof: proveFromPackage(pkg, "package.json"), facts, refused: peerRefusal(pkg) ?? undefined };
+  return { proof: proveFromPackage(pkg, "package.json"), facts, refused: installRefusal(pkg) ?? undefined };
 }
 
 // One tree call, then free reads of whatever it points at.

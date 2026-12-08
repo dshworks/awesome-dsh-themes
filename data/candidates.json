@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-08",
   "candidates": [
     {
       "repo": "10086ggqq/dsh_theme_Minecraft",
@@ -9,6 +9,16 @@
       "stars": 3,
       "description": "把 DeepSeek Harness 变成 Minecraft Java Edition 风格——WebGL 旋转全景主菜单、存档式会话选择、四种游戏模式对应 Agent 预设、世界内 HUD 聊天台、像素风工具卡片与审批面板、AI 思考时触发跑酷小游戏、8-bit 合成音效与自定义背景音乐、五类互动桌宠与红石粒子特效。零侵入 DSH 核心源码，经典界面一键切回。",
       "discovered": "2026-09-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "1151104369/dsh-bili-bg",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "把 B 站视频当作可控的全屏背景，边工作边看：BV 号/链接即播，支持登录高清、分P、弹幕、宅舞区、下载与连播。",
+      "discovered": "2026-12-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
@@ -62,6 +72,16 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "amvchillsad/dsh-live-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: puts your own image, GIF animation or looping video behind the whole app and makes the interface see-through, so the background is actually visible.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "Ansellwan/DSH-Custom-Wallpaper",
       "sources": [
         "github-topic"
@@ -109,6 +129,16 @@
       "stars": 0,
       "description": "昼夜壁纸 / Day & Night Wallpaper：跟着真实时钟走的 DSH 壁纸插件（雪峰 / 东京两套取景，可蒙皮，皮肤可让位）",
       "discovered": "2026-11-15",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Buggist/dsh-ui-theme-azure",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "azure 蔚蓝主题 · DSH 客户端插件组合包：视觉分区、上下文压缩按钮、插件包拖入安装、文件拖出、图片浏览与动效修复",
+      "discovered": "2026-12-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
@@ -192,6 +222,16 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "drliuhuan/dsh-plugin-agy-bg",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness Web UI plugin: a mouse-following WebGL particle background recreated from antigravity.google.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "DSH-EAC/EAC-skin-loader",
       "sources": [
         "github-topic"
@@ -206,9 +246,19 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 39,
+      "stars": 40,
       "description": "DSH UI Skin Loader / DSH UI 皮肤加载器",
       "discovered": "2026-10-17",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "fictionking/dsh-running-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "把 DSH 对话里的运行行换成小镇街景与 8 个 NPC（DSH 主题插件）",
+      "discovered": "2026-12-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
@@ -219,6 +269,26 @@
       "stars": 0,
       "description": "DSH skin plugin: stylesheet-only theming with a self-contained skin library (per-mode dark/light presets, import/export, one settings section)",
       "discovered": "2026-10-17",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "FukeWang/dsh-xp-sidebar-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Restyles the Better Sidebar panel with Windows XP chrome for the XP Luna skin.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "FYTG-Sprite/dsh-shenhai-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Deep sea glass dynamic video wallpaper skin for DeepSeek Harness · 蜃海动态皮肤",
+      "discovered": "2026-12-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
@@ -342,6 +412,16 @@
       "hold": "a copy of the listed 10086ggqq/dsh_theme_terraria: skin/terraria.css is byte-identical (sha256 caee13ca...), same package name dsh-theme-terraria, 39 files each; listing it would count one skin twice. List it if the owner says it is a maintained successor."
     },
     {
+      "repo": "jianghuifr/dsh-material-icon-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Material Icon Theme file and folder icons for the DeepSeek Harness Web UI — Files tree always, workspace surfaces switchable.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "Jisiyong-A/dsh-plugin-background-compaction",
       "sources": [
         "routed-from-plugins"
@@ -396,7 +476,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 3,
+      "stars": 4,
       "description": "DeepSeek Harness 桌面壁纸：和你的大肥鱼一起生活吧！/DeepSeek Harness wallpaper——live with your whale girl!",
       "discovered": "2026-10-05",
       "note": "installs into dsh (bridge/package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -442,6 +522,15 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "LMY1723/theme-basic",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (packages/dsh-plan-access-mode/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "LoveIrishCoffee/dsh-effort-ultra-skin",
       "sources": [
         "github-topic"
@@ -466,7 +555,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 1,
+      "stars": 2,
       "description": "把本机 Wallpaper Engine 壁纸放到 DSH 界面背后：场景/视频/网页/图片四类壁纸，液态玻璃外观、音频可视化、遮挡省电、费用显示",
       "discovered": "2026-10-26",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -476,7 +565,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 5,
+      "stars": 6,
       "description": "替换“深度求索中”为任意你想要的文本，比如：少女祈祷中......",
       "discovered": "2026-09-28",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -532,6 +621,16 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "qkxyanimax/dsh-chat-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "对话框背景：给 DeepSeek Harness 的对话列铺一张壁纸，支持遮罩、缩放取景、幻灯片与只看壁纸模式。",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "QXingYShu/dsh-mcskin-studio",
       "sources": [
         "github-topic"
@@ -542,6 +641,16 @@
       "note": "installs into dsh (plugin/dsh-mcskin-studio/package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "reygreen1/dsh-theme-phantom-blade-zero",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "影之刃零 (Phantom Blade Zero) theme bundle for the DeepSeek Harness Web GUI.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "Sh1wu0814/dsh-chat-background",
       "sources": [
         "routed-from-plugins"
@@ -550,6 +659,16 @@
       "description": "Chat background plugin for DeepSeek Harness - set an image as the chat view background, inspired by VSCode background extension.",
       "discovered": "2026-09-01",
       "note": "installs into dsh (package.json#dsh.client) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "shoutingyihui/dsh-client-ui-netease-lyrics-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Netease CloudMusic lyric wallpaper plugin for the DeepSeek Harness Web UI",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
       "repo": "Sostay/dsh-wallpaper",
@@ -661,11 +780,21 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "wescien/dsh-lucien-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "宇宙无敌背景 · 7 套动态场景 + 星尘 / 流星 / 光标光晕 / 雪花，给 DeepSeek Harness 桌面端的壁纸插件",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "WPH666-py/ai-new-skin",
       "sources": [
         "github-topic"
       ],
-      "stars": 0,
+      "stars": 1,
       "description": "AI 娘壁纸皮肤：65 张壁纸，一键设为 Harness 编辑器背景，或设为 Windows 桌面壁纸。",
       "discovered": "2026-11-15",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -721,6 +850,16 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "yangyangxia2-lab/dsh-wallpaper-player",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: browse and play local Wallpaper Engine video wallpapers from a DSH settings page.",
+      "discovered": "2026-12-08",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
       "repo": "YorenZZZ/DeepseekHarness-Desktop-Skin",
       "sources": [
         "github-topic"
@@ -728,6 +867,16 @@
       "stars": 1,
       "description": "DeepSeek Harness 桌面版皮肤 —— 白骑士（非官方外部插件）",
       "discovered": "2026-10-17",
+      "note": "installs into dsh (plugin/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "YunxiZheng/dsh-wallpaper-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: use Wallpaper Engine wallpapers as the conversation background (video, live web, recorded scene).",
+      "discovered": "2026-12-08",
       "note": "installs into dsh (plugin/package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
@@ -745,7 +894,7 @@
       "sources": [
         "routed-from-plugins"
       ],
-      "stars": 1,
+      "stars": 2,
       "discovered": "2026-11-02",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },

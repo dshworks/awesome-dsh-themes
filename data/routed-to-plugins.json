@@ -1,7 +1,7 @@
 {
   "_comment": "Repos this registry opened and found to be plugins wearing a skin's name: launchers, palette boards, skin *authoring* tools. awesome-dsh-plugins reads this file as a discovery lane (source: routed-from-themes) and will not route them back here by name. A row here is also in rejected.json with the reason; this file is the forwarding address, that one is the verdict.",
-  "updated": "2026-09-09",
-  "count": 5,
+  "updated": "2026-12-08",
+  "count": 6,
   "repos": [
     {
       "repo": "zhangguiping-xydt/dsh-skin-studio",
@@ -36,6 +36,13 @@
       "description": "Enhanced skill plugin for DeepSeek Harness (DSH): fuzzy slash search, interactive multi-skill palette and preset bundles.",
       "stars": 0,
       "routed": "2026-09-09",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "sayzwx/dsh-custom-model",
+      "description": "Custom-model console + model probe for the DeepSeek Harness Models page: manage llm-pi-ai providers in one list, and ask an endpoint which models answer, their real context window, max output and accepted reasoning levels.",
+      "stars": 3,
+      "routed": "2026-12-08",
       "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
     }
   ]
