@@ -223,15 +223,27 @@ async function fromRoutedQueue() {
     }));
 }
 
+// The topics overlap: on 2026-12-08, 17,806 of `dsh`'s 21,983 repos and
+// 29,084 of `deepseek-harness`'s 31,256 also carry a topic swept before them,
+// and each was paged in full again only to be counted as already seen. Pro
+// rata by repo count, those re-reads cost about 36 of that run's 73 minutes,
+// and the 75-minute job cap cancelled six runs between 2026-11-24 and 12-07
+// (the cap kills the whole sweep, so a cancelled run queues nothing). So each
+// topic is searched minus the topics already swept (`-topic:x`); the coverage
+// line still reports the whole topic's size, read with one probe.
 async function fromTopics() {
   const out = [];
+  const swept = [];
   for (const topic of TOPICS) {
     const base = `topic:${topic}`;
     const probe = await searchRepos(base, 1);
     const total = probe.total_count;
     const before = new Set(out.map((r) => r.repo)).size;
-    if (total <= SEARCH_CAP) await drain(base, out);
-    else await sweepRange(base, EPOCH, isoDay(Date.now() + 86400000), out);
+    const query = [base, ...swept.map((t) => `-topic:${t}`)].join(" ");
+    const remaining = swept.length ? (await searchRepos(query, 1)).total_count : total;
+    swept.push(topic);
+    if (remaining <= SEARCH_CAP) await drain(query, out);
+    else await sweepRange(query, EPOCH, isoDay(Date.now() + 86400000), out);
     // Coverage, not just yield: a sweep that read part of a topic and a topic
     // that went quiet produce the same candidate count.
     const seen = new Set(out.map((r) => r.repo)).size - before;
