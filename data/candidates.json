@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-08",
   "candidates": [
     {
       "repo": "10086ggqq/dsh_theme_Minecraft",
@@ -10,6 +10,42 @@
       "description": "把 DeepSeek Harness 变成 Minecraft Java Edition 风格——WebGL 旋转全景主菜单、存档式会话选择、四种游戏模式对应 Agent 预设、世界内 HUD 聊天台、像素风工具卡片与审批面板、AI 思考时触发跑酷小游戏、8-bit 合成音效与自定义背景音乐、五类互动桌宠与红石粒子特效。零侵入 DSH 核心源码，经典界面一键切回。",
       "discovered": "2026-09-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "1151104369/dsh-bili-bg",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "把 B 站视频当作可控的全屏背景，边工作边看：BV 号/链接即播，支持登录高清、分P、弹幕、宅舞区、下载与连播。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "1165655527-dot/dsh-cyber-green-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "CRT 赛博绿配色主题 for DSH：侧边栏/顶栏/输入框/浮层统一绿色 + 扫描线，输入框左侧小开关一键切换。基于设计令牌实现，新装插件自动跟随配色。建议搭配 dsh-claude-style（Nwflower，MIT，https://github.com/Nwflower/dsh-claude-style）使用：它提供排版与动效层。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "16bh/dsh-eye-care-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 护眼主题插件：整体降低界面蓝光与亮度，长时间写作不刺眼",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "23KeyPosition/dsh-stardew-skins",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Stardew Valley seasonal skin for DeepSeek Harness (third-party, unofficial)",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "2DHardty/dsh-renpy-skin",
@@ -30,6 +66,24 @@
       "description": "Keyboard-driven model & reasoning-effort palette plugin for DeepSeek Harness (Ctrl+L)",
       "discovered": "2026-11-15",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Activer007/dsh-skin-engine",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "一款适用于 DeepSeek Harness 的轻量级皮肤引擎，支持动态主题、神秘效果、自定义人物和聊天界面实时预览。A lightweight skin engine for DeepSeek Harness with dynamic themes, customizable character artwork, and live chat previews.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ai-graveyard/dsh-skin-com",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Independent visual skins for the DeepSeek Harness UI",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "alexmaze/dsh-session-palette",
@@ -60,6 +114,24 @@
       "description": "DSH 技能助手：输入框旁的技能清单、分类/收藏/翻译，回答下方显示本轮用到的技能",
       "discovered": "2026-11-01",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "ALPDM00/dsh-theme-mls-desktop",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "Marathon 风格的 FUI + 编辑排印故障主题，面向 deepseekHarness 桌面端（Electron）：透明冷启动入场、分阶段鲸鱼揭幕、原生 caption 按钮交接、七选一的主题配色（UI 强调色 + 背景点阵字形色，点阵另有密度 / 透明度 / 呼吸速度三个旋钮）、把输入框上方原生运行提示换成 132px 运行动画条带（人形传送 / 思考点阵 + 实时用时 / 当前工具）、内",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "amvchillsad/dsh-live-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: puts your own image, GIF animation or looping video behind the whole app and makes the interface see-through, so the background is actually visible.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Ansellwan/DSH-Custom-Wallpaper",
@@ -102,6 +174,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "ArmedHelicopter/dsh-timelessNascence-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Timeless Nascence 主题：藏青 / 黑 / 白极简科技风的 DeepSeek Harness 客户端皮肤（派生自 dsh-closure-skin，MIT）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ArstraOBY/dsh-cyberpunk-style",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Cyberpunk 2077 / Night City theme for the DeepSeek Harness Web UI, with a 35-switch settings console and per-panel zoom.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "AsahiMoon/dsh-hakimi-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "移植自 antigravity-hakimi-theme 的 DeepSeek Harness 星轨动态皮肤插件（哈基米星轨 / HiDPI 星空舞台 / 侧栏开关）",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "asdw159632/dsh-daynight-wallpaper",
       "sources": [
         "github-topic"
@@ -110,6 +209,114 @@
       "description": "昼夜壁纸 / Day & Night Wallpaper：跟着真实时钟走的 DSH 壁纸插件（雪峰 / 东京两套取景，可蒙皮，皮肤可让位）",
       "discovered": "2026-11-15",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Asukahimi/dsh-nier-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH Desktop theme: Nier from Granblue Fantasy (not NieR:Automata). Palette + wallpaper + stickers + animated mascot.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "aurasuisui/dsh-moonset-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 5,
+      "description": "Moonset（月落）浅/深双主题插件 for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "AyanamReiIV/dsh-plugin-wallpaper-machine",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Use your WallpaperMachine library as the DeepSeek Harness background (macOS): live Scene wallpapers via WebWallGL, video and image wallpapers.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Azetus/dsh-theme-elwire",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "An electroluminescent retro theme for the DeepSeek Harness UI.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "baicheng2333/dsh-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH 插件：整窗背景图片，主题底色覆盖，可调强度与模糊；图片仅保存在本机。Custom background picture for the DeepSeek Harness Web GUI.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "baracamera/dsh-theme-brutal-garden",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Neo-brutalist theme for DeepSeek Harness: warm stone, lime accent, sharp corners, hard offset shadows. Port of obsidian-brutalgarden (MIT).",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "BeckChiang/open-sea-skin",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "实时海洋皮肤 · Realtime ocean theme for DeepSeek Harness Desktop and Web",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "BellIvan/calliope-ink-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "纸墨 · 旧书店：给 DeepSeek Harness 的明暗双档纸墨皮肤（配色 + 纸纹 + 雨/浮尘 + 宋体 + 彩蛋）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "bigm4ngo/dsh-skins",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 4,
+      "description": "Downloadable skins for DeepSeek Harness Web. Install dsh-skin to apply these themes.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "bin9317/dsh-theme-mac-platinum",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Mac OS 8.1 Platinum–inspired theme for DeepSeek Harness Desktop.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Buggist/dsh-ui-theme-azure",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "azure 蔚蓝主题 · DSH 客户端插件组合包：视觉分区、上下文压缩按钮、插件包拖入安装、文件拖出、图片浏览与动效修复",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "buxu777/dsh-theme-buxu",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "不虚 · 质肤 / Buxu Skin — 六套单色相配色方案，强调色与推理强度条随配色一起切换，对话头像按配色自适应，含独立设置页",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "byteuser1977/ColaMD-themes",
@@ -122,6 +329,41 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "caprimoon/dsh-live-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "为 DeepSeek Harness 打造的动态壁纸与五区毛玻璃：五源在线图库、本地媒体导入、离线 Canvas 场景，以及左侧栏/内容区/输入框/用量栏/指令菜单各自独立的底色、遮罩与虚化。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "carreyda/dsh-kairosoft-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "caseclose/dsh-custom-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Configurable custom wallpaper plugin for the DeepSeek Harness Web UI",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "charles-fin-leo-mc/dsh-skin-liquid-pistachio",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "液态玻璃马卡龙主题 for DeepSeek Harness · 三套配色 + 昼夜双模式",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "chenxinmengY/wechatagent-background-voice-adapter",
       "sources": [
         "routed-from-plugins"
@@ -130,6 +372,15 @@
       "description": "WeChatAgent background native voice-message adapter for DSH. Independent adaptation, not an upstream fork or official distribution.",
       "discovered": "2026-11-02",
       "note": "installs into dsh (plugins/dsh-social-bridge-plugin/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "chineseflycore/dsh-cyrene-theme-change",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "昔涟（Cyrene）主题：粉白渐变毛玻璃 UI + 侧边栏可编辑的人格设定 + 表情包 / 背景图 / 世界书 + 认知记忆（L0/L1/L2 分层、成色衰减、语义召回、账本与健康行、压缩反思）与关系情绪 | A Cyrene (Honkai: Star Rail) theme for DeepSeek Harness",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "chokingson/dsh-travel-wallpaper",
@@ -162,6 +413,60 @@
       "note": "installs into dsh (package.json#dsh.client) but nothing in the tree restyles it"
     },
     {
+      "repo": "CloudSen/dsh-umbrella-hive-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Resident Evil: The Hive theme for DeepSeek Harness — a black-and-crimson interface over a live 3D Hive model. Light and dark schemes.《生化危机：蜂巢》DeepSeek Harness 主题——黑红控制室界面，背后是一整座实时渲染、按航拍机位环绕的 3D 蜂巢设施；明暗双配色，侧栏为保护伞标志，不含任何游戏素材。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Comtach/dsh-theme-lcars",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "dsh-theme-lcars",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "cssn12333/dsh-antigravity-prism",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness (DSH) optical prism theme — WebGL2 horizon aurora & matrix ripple field, Codex soft rainbow typography, frosted glass, 24-node water-vial context monitor, color-shifting effort slider & 4 pixel mascots.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "daniei-chen/dsh-obsidian-prism",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "description": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "DaYangtuo247/dsh-whale-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Whale theme for DeepSeek Harness: animated DeepSeek-website background, see-through shell, liquid glass and its own theme settings page.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "DoDo-Jack/dsh-hermes-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Hermes themes for DSH Web: Gold HUD + Super Mario / Zelda / Pokémon; 5 local photo backgrounds, full-colour / theme-colour. No photos included.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "donwww/dsh-client-ui-skin-manager",
       "sources": [
         "github-topic"
@@ -192,6 +497,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "dqws597-afk/dsh-background-computer-use",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "给 DeepSeek Harness (DSH) 加「后台操作」能力：不抢焦点、不弹窗地驱动 Windows 桌面与浏览器。含配置模板与操作纪律。Background computer-use setup for DSH.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Dreamfounder/dsh-theme-inkfall",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "Inkfall theme for the DSH Web GUI: an ink-wash skin with rice-paper grain, gold hairlines, a corner astrolabe and serif typesetting.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "drliuhuan/dsh-plugin-agy-bg",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness Web UI plugin: a mouse-following WebGL particle background recreated from antigravity.google.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "DSH-EAC/EAC-skin-loader",
       "sources": [
         "github-topic"
@@ -206,10 +538,55 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 39,
+      "stars": 40,
       "description": "DSH UI Skin Loader / DSH UI 皮肤加载器",
       "discovered": "2026-10-17",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Effortful-lion/dsh-skin-muro",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Muro 4K wallpapers as a DeepSeek Harness skin — browse, download, apply, tune contrast. Light/dark aware.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Eric782155/dsh-lilac-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "用紫罗兰与丁香紫色系为 DeepSeek Harness 网页界面换肤。浅色模式是淡紫表面配深紫主按钮、链接与焦点环，深色模式是近黑紫表面配淡紫主按钮。用户消息气泡是很淡的丁香色、以丁香紫描边，选中与悬停也用丁香紫。会话右侧轮次导航条上，「当前轮次」是淡紫，鼠标悬停或键盘聚焦的那一条略强一些；滚动条滑块改用更深的紫灰，悬停时更醒目。覆盖表面、文字、边框、按钮、菜单、代码块、侧边栏与滚动条，跟随「外观」设置，启用后立即生效。成功、警告、错误等状态色保持原值，语法高亮、文件差异、JSON 树与文档预览表面也沿用原配色。关闭方式：打开「插件」页面停用「丁香皮肤」，配色立即恢复。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Ernesto-yuan/dsh-theme-switcher",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Personalization for DeepSeek Harness: 20 light/dark palettes including macaron gradients and a rainbow, eight emoji backgrounds plus a custom image, frosted glass, and a pinned sidebar page.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ExTetragon/dsh-illuminating-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "卡片风格的 DSH 简约毛玻璃皮肤主题，纯 CSS 注入，不调用宿主 API。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "fictionking/dsh-running-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "把 DSH 对话里的运行行换成小镇街景与 8 个 NPC（DSH 主题插件）",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Firefly-Star/dsh-mini-skin",
@@ -222,6 +599,51 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "firefoxbig/dsh-seasonal-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Four-season gradient themes for DeepSeek Harness: sidebar theme studio, automatic seasonal switching, full light/dark palettes.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "fox007xp/dsh-plugin-bg-color",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "DSH background-color plugin: live-tune window, surface, overlay and sidebar colors, with built-in light and dark presets.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "frankfurtlin/dsh-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Theme tokens and visual primitives for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "FukeWang/dsh-xp-sidebar-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Restyles the Better Sidebar panel with Windows XP chrome for the XP Luna skin.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "FYTG-Sprite/dsh-shenhai-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Deep sea glass dynamic video wallpaper skin for DeepSeek Harness · 蜃海动态皮肤",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "gaopengpian/dsh-custom-ui-theme",
       "sources": [
         "github-topic"
@@ -230,6 +652,15 @@
       "description": "DeepSeek Harness Desktop region-based UI theme customizer (background/border/text styles, element picker, highest-priority overrides)",
       "discovered": "2026-10-26",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Gg44183/deepseek-companion-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 3,
+      "description": "Turn your desktop into an interactive DeepSeek whale companion wallpaper with WebGL animations, touch reactions, audio-reactive playback, and readable source.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "ggxx001/dsh-skin-updater",
@@ -242,6 +673,42 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "ghostmss86-afk/dsh-skin-studio",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 皮肤与壁纸插件：本地视频当聊天壁纸且有声，支持播放列表与进度拖动，预设/自定义配色、渐变与图片壁纸。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "GitNoHup/macaron-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "🍬 马卡龙毛玻璃主题（Macaron Glassmorphism Theme）— DeepSeek Harness 动态主题插件：四套马卡龙配色、145° 双色渐变、毛玻璃卡片；日间上色 / 夜间自动清除并记忆恢复。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Glazyon/dsh-shuguang-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 3,
+      "description": "星源主题套装：四套日夜皮肤、开屏动画与三个交互 PET，适用于 DeepSeek Harness。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "gzg66/dsh-gemini-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Dark-only Gemini Neural Expressive-inspired skin for the DeepSeek Harness Web GUI: capsule composer, aurora, and a local image/MP4 wallpaper library.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "h2682503133/dsh-wallpaper-rotation",
       "sources": [
         "routed-from-plugins"
@@ -252,6 +719,15 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "hanhan1137/theme-coach-dsh",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "theme-coach-dsh: DSH (DeepSeek Harness) adapted UI theme coach - Q&A guided theme design, official-asset wayfinding, palette derivation, contrast checks (based on openclaw-ui-theme-coach v1.5.0)",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "hanzhaoxuan2991479447-del/deepseek-harness-custom-bg",
       "sources": [
         "github-topic"
@@ -260,6 +736,15 @@
       "description": "DeepSeek Harness Web 动态背景插件：多图导入、拖拽排序、自动轮换、融入度与主题自适应",
       "discovered": "2026-08-20",
       "note": "README names --dsw-* tokens but no sheet in the tree carries them"
+    },
+    {
+      "repo": "hardcandydemoralisation573/dsh-xiaoyao-skins",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "为 DeepSeek Harness Web 提供可安装、可卸载、可测试的社区皮肤合集，不替换核心系统，支持即刻预览。",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "HaydenSmith1121/dsh-wallhaven-wallpaper",
@@ -282,6 +767,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "HelloGUOSHIJUN/dsh-claude-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Claude 主题：把 DeepSeek Harness 的 Web 界面换成 Claude 的视觉语言（暖白纸感、陶土橙点缀、衬线字体、CDS 动效）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "hippone/dsh-aurora-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Animated aurora background theme for the DeepSeek Harness Web GUI",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "hitangjun/dsh-theme-kit",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Theme Kit for DeepSeek Harness: pick any accent color and derive matching light and dark palettes",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "hkhlpj/dsh-boot-theme",
       "sources": [
         "github-topic"
@@ -290,6 +802,15 @@
       "description": "DeepSeek Harness 冷启动开机动画插件：全屏播放自定义视频/音频，播完转场进入主界面。支持每次冷启动 / 每天首次 / 仅首次、淡出 / 缩放模糊 / 镜片破碎转场、跳过手势与实时预览。",
       "discovered": "2026-11-01",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "ht34robot-173000/dsh-win11-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Windows 11 (Fluent) skin for the DSH Web GUI: host-injected stylesheet on --dsw-* tokens, layout-safe.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "hugo2046/dsh-ascii-sharks-skin",
@@ -332,6 +853,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "italycalibur2019/dsh-mera-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "MERA (Mermaid.js gijinka) theme plugin for DeepSeek Harness: raspberry rose #FF3670 x pearl white x ink navy, light and dark",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Jack-Brown-ndhd/MacVibe-Theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 的 macOS / Apple HIG 外观插件：9 套配色 + 自定义主色、磨砂云顶、色彩浓度、背景与提示音。Appearance-only plugin for DSH.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "JamieYoungYang/dsh-inkstone-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "七件文房色板 + 字体层 + 画布渐变，给 DeepSeek Harness 的七套水墨主题：汝窑 / 赭石 / 松烟 / 青瓷 / 紫毫 / 宣纸 / 胭脂",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "jiabei20031104/dsh_theme_terraria",
       "sources": [
         "github-topic"
@@ -340,6 +888,15 @@
       "description": "Terraria pixel theme for DeepSeek Harness (Desktop + Web)",
       "discovered": "2026-10-18",
       "hold": "a copy of the listed 10086ggqq/dsh_theme_terraria: skin/terraria.css is byte-identical (sha256 caee13ca...), same package name dsh-theme-terraria, 39 files each; listing it would count one skin twice. List it if the owner says it is a maintained successor."
+    },
+    {
+      "repo": "jianghuifr/dsh-material-icon-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Material Icon Theme file and folder icons for the DeepSeek Harness Web UI — Files tree always, workspace surfaces switchable.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Jisiyong-A/dsh-plugin-background-compaction",
@@ -372,6 +929,42 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "kapibalawang-max/dsh-capybara-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "圆角卡片配色皮肤 for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "kapibalawang-max/dsh-cherry-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Cherry Studio inspired light/dark skin plugin for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "KhalilYamber/dsh-ZZZagent-skins",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Remielle Dan —— DeepSeek Harness（DSH）Web 主题插件：深蓝玻璃外观 + 蕾米埃尔背景 + 输入区紫色强调。不依赖皮肤中心。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Kiki-trouvaille/dsh-fresh-green-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "A fresh white-green theme studio for DeepSeek Harness: 4K photo or video wallpaper, paper-anchored palettes, translucent reply bubbles, brand tinting, named themes with import/export.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "kjx-talesofai/dsh-plugin-session-palette",
       "sources": [
         "github-topic"
@@ -396,7 +989,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 3,
+      "stars": 4,
       "description": "DeepSeek Harness 桌面壁纸：和你的大肥鱼一起生活吧！/DeepSeek Harness wallpaper——live with your whale girl!",
       "discovered": "2026-10-05",
       "note": "installs into dsh (bridge/package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -412,6 +1005,24 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "lbg2002/dsh-glaze-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Chinese porcelain & Morandi theme for DeepSeek Harness (dsh) with 16 OKLCH palettes, 6 presets, deep UI styles, artistic fonts, brand customization, and 0% idle GPU/CPU overhead.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Le-Overdue/DSH-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Warm cream/charcoal palette theme for DeepSeek Harness (dsh) Web UI, light and dark.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "leeseo39/dsh-we-wallpaper",
       "sources": [
         "github-topic"
@@ -420,6 +1031,24 @@
       "description": "Wallpaper Engine assets as DeepSeek Harness dynamic background — upstream skin-center 0.3.14 source snapshot + self-built WE engine research",
       "discovered": "2026-09-08",
       "note": "installs into dsh (research/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "lidaiyue/dsh-eye-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "dsh设置 → 通用 → 背景、字重与行高",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Lin-Liszt/dsh-aemeath-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "description": "DeepSeek Harness 的 Aemeath（爱弥斯）主题：像素窗口框、全息卡片、4K 开屏、视频背景。",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "LittleLemonJam/dsh-chat-background",
@@ -432,6 +1061,15 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "LiueCreater/dsh-lifiwallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "自定义图片/视频背景与裁切、壁纸模糊、卡片式半透明/磨砂/液态玻璃、图片取色主题，以及侧栏余额与今日 token 小组件。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "lixinpeng139/dsh-ascii-video-background",
       "sources": [
         "github-topic"
@@ -440,6 +1078,14 @@
       "description": "Live ASCII character-video wallpaper for DeepSeek Harness, with a bundled default video and a Settings page for your own clips.",
       "discovered": "2026-11-06",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "LMY1723/theme-basic",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
     },
     {
       "repo": "LoveIrishCoffee/dsh-effort-ultra-skin",
@@ -452,6 +1098,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "lqc11cql/dsh-comic-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Neo-brutalist comic sticker skin for DeepSeek Harness: ink outlines, hard offset shadows, halftone paper and sticker controls.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "lucky01222/dsh-workbench-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Light/dark theme with APTX logo and optional artwork panels for official DeepSeek Harness Web",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "LUgABeEEE/dsh-theme-elysia",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "乐土礼堂 · 白昼与夜樱 —— 给 DeepSeek Harness 的一身樱粉配色（web profile 适配版）：乐土大厅实景打底、重绑 --dsw-* 底层色阶，设置里可换底图/透明度/放大/晃动",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "luoyuejun9/dsh-skin-rotation",
       "sources": [
         "routed-from-plugins"
@@ -462,24 +1135,105 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
-      "repo": "maoshiba6863/dsh-we-wallpaper",
+      "repo": "luozone001/dsh-fanren-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "凡人·朱煞 — a DeepSeek Harness (DSH) Web GUI theme plugin: full-window crimson xianxia motion wallpaper, vermilion-and-ink token palette, HTTP Range media route, and a Settings → 凡人·朱煞 page.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "LZHMS/dsh-fonts-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH plugin: global wallpaper behind the whole app (local file or URL, live opacity) + per-area custom fonts — interface, conversation, code — with Latin/CJK pickers, live previews and 1,200+ searchable installed faces.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "MagicSweepy/blue-archive-theme",
       "sources": [
         "github-topic"
       ],
       "stars": 1,
+      "description": "Just a Blue Archive style UI Theme for DeepSeek Harness.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "maoshiba6863/dsh-we-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
       "description": "把本机 Wallpaper Engine 壁纸放到 DSH 界面背后：场景/视频/网页/图片四类壁纸，液态玻璃外观、音频可视化、遮挡省电、费用显示",
       "discovered": "2026-10-26",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Maxwelltoo/dsh-live-pixel",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Four animated pixel-art scenes for DeepSeek Harness, rendered in real time with WebGL.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "me9rez/dsh-kimi-code-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness（DSH）Web 界面主题插件：Kimi Code 风格浅/深色配色，覆盖 157 个主题 token、Shiki 语法色与圆角尺度，并调整会话列、输入框和聊天头部比例。",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Menghuan1918/dsh-deep-diving-skin",
       "sources": [
         "github-topic"
       ],
-      "stars": 5,
+      "stars": 6,
       "description": "替换“深度求索中”为任意你想要的文本，比如：少女祈祷中......",
       "discovered": "2026-09-28",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "Minestar114514/dsh-fairy-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "一个面向 DeepSeek Harness（DSH）的 Fairy 主题：HDD 深色/日间皮肤、新会话页大眼睛与字标、侧栏余额卡、语音包，以及用本机 GPT-SoVITS 朗读回复。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Mingtian-Lii/dsh-wechat-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "WeChat-style theme for the DeepSeek Harness Web GUI",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Mr-Y-LYB/liquid-glass-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Liquid glass skin for DeepSeek Harness - keeps the active theme's palette, only lowers background opacity. Layers over Claude-style instead of replacing it.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "MrXiaoM/dsh-theme-darcula",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "将 DSH 改成经典 JetBrains IDEA 主题风格 (Darcula)",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "mwilljx-web/dsh-plugin-wallpaper",
@@ -492,6 +1246,24 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "Neflibata02/dsh-Obsidian-Prism",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 3,
+      "description": "DeepSeek Harness (dsh) port of Obsidian Prism — optical themes, 2D fluid ripple, starry reasoning slider, DeepSeek whale mascot & session tools · Obsidian Prism 的 DeepSeek Harness 移植版（光学主题、流体波纹、星空推理滑条、蓝鲸像素宠与会话增强）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "newbeebird/dsh-theme-gruvbox",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "类似gruvbox风格的dsh主题，欢迎品鉴。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "nu0y4/dsh-manual-bg",
       "sources": [
         "routed-from-plugins"
@@ -500,6 +1272,51 @@
       "description": "One-click move a running shell command to the background in DeepSeek Harness: a run tool whose card carries a small SVG U-turn button.",
       "discovered": "2026-10-18",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "nzlov/dsh-bing-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Daily Bing wallpapers, image-derived theme colours, and automatic light/dark appearance for DSH Web.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "OGHong/dsh-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 3,
+      "description": "An ASCII ocean behind the New Session screen of DeepSeek Harness — fish schools that flee, orcas that hunt, themed and translucent. Engine ported from stackedlol/ascii-sharks (see NOTICE.md).",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ohmybro/dsh-hf-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Amber Commons — an original warm-cream developer theme for DeepSeek Harness: light/dark design tokens, an accessible component layer and an on-demand Resource Hub (resource directory, repository detail, Harness run view).",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "omdsh-dev/dsh-web-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Six-in-one light/dark skin pack for the DeepSeek Harness Web GUI: Minimal, Brutalism, Morandi, Pixel, Solarized, and Dracula.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "OrphBladean/dsh-nahida-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 5,
+      "description": "纳西妲主题：草元素绿意配色 + 纳西妲徽记 + 祝福语 + 飘落叶片 | A Nahida theme for the DeepSeek Harness (DSH) Web GUI. Made with DSH.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "OZONGO/dsh-background-compaction",
@@ -512,6 +1329,15 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "P3terHan/dsh-retro-pixel-themes",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Retro Pixel Themes — 12 visual themes for DeepSeek Harness (7 retro pixel/CRT styles). 复古像素主题：12 款主题，含 7 款复古像素/CRT 风。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "panan3562-svg/pangu-desktop-theme",
       "sources": [
         "github-topic"
@@ -520,6 +1346,24 @@
       "description": "盘古 · 华为风格开屏动画的桌面端移植：DeepSeek Harness 插件 + Codex/ChatGPT 桌面版启动器注入（动画来自 pangu-cli-theme）",
       "discovered": "2026-10-26",
       "note": "installs into dsh (dsh/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "panyz/dsh-vice-coast-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Vice Coast — 日落配色主题 for DeepSeek Harness (DSH)：取样自 GTA VI 主视觉，紫夜 + 暖纸双明度，含代码/diff 配色与自定义品牌位",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "PaoMoXML/dsh-theme-ink",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "原生优先的 DSH 主题：六套调色板、工作区密度、圆角、ASCII 字形与隐藏 logo，全部通过原生主题 token 生效。",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "pbadgpmeb22791-sketch/dsh-we-wallpaper",
@@ -532,6 +1376,51 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "project-felys/dsh-background-image",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Wallpaper for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "QIFANAI/dsh-startup-cockpit",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "DeepSeek Harness 机甲座舱：六拍启动动画 + 界面皮肤，完整素材随包发布（素材 CC BY-NC 4.0，代码 MIT）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "qinvnb/dsh-theme-integration",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Customize DeepSeek Harness with themes, fonts, and backgrounds, plus a keyboard-driven model picker and actions for past messages.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "qisisiqi/dsh-sf-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "description": "《少女前线》铁血工造主题 for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "qkxyanimax/dsh-chat-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "对话框背景：给 DeepSeek Harness 的对话列铺一张壁纸，支持遮罩、缩放取景、幻灯片与只看壁纸模式。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "QXingYShu/dsh-mcskin-studio",
       "sources": [
         "github-topic"
@@ -542,6 +1431,95 @@
       "note": "installs into dsh (plugin/dsh-mcskin-studio/package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "raheemmi/dsh-theme-palette",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Theme palette picker for the DeepSeek Harness Web UI: nine palettes, an Obsidian theme, and a Cyberpunk neon theme with a HUD backdrop and custom brand mark.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Region541981/dsh-palette-studio",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Theme studio bundle for DeepSeek Harness: ready palettes, custom named themes, 19 UI color tokens with live preview, and a custom app logo.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Renakoni/awesome-dsh-themes",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "description": "DeepSeek Harness 主题合集，也是 DSH Desk 主题列表的上游仓库。A collection of themes for DeepSeek Harness and the upstream repository for the DSH Desk theme list.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "RevolutionLA-Bot/dsh-dream-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 换肤 / 壁纸 / 主题包插件 (dsh-plugin) — 8 套 Mirage 主题、每用户强调色、壁纸2.0、主题包导入导出/分享链接、收藏与随机，纯原生 token 系统实现。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "reygreen1/dsh-theme-phantom-blade-zero",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "影之刃零 (Phantom Blade Zero) theme bundle for the DeepSeek Harness Web GUI.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ryangallager0323-jpg/dsh-skin-atelier",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Atelier — a warm paper-and-ink skin with liquid-glass surfaces for DeepSeek Harness",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "say007go/dsh-palette",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 的轻量配色插件。没有花哨的主题特效，只提供多种多样的界面配色：105 款主题（57 款深色 + 48 款浅色），按经典、高饱和、柔和、复古与暖色分组；在设置页一行切换，自动跟随深色/浅色外观。配色持续更新中。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "saylordevs/dsh-plugin-theme-packs",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Editor color themes for the DeepSeek Harness web interface, with a picker in Settings.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "scottlc211/dsh-columbina-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "seaflynowing/dsh-skin-zhengwu",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 政务办公皮肤：宣纸底色、墨色正文、朱砂强调，浅色与深色两套；新会话 logo 区为朱红书法「为人民服务」，正文按公文排版（仿宋两字缩进、黑体/楷体标题、三线表）。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "Sh1wu0814/dsh-chat-background",
       "sources": [
         "routed-from-plugins"
@@ -550,6 +1528,95 @@
       "description": "Chat background plugin for DeepSeek Harness - set an image as the chat view background, inspired by VSCode background extension.",
       "discovered": "2026-09-01",
       "note": "installs into dsh (package.json#dsh.client) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "shanzhubibi/Dairy-dsh-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "一本有小狗陪伴的 DeepSeek Harness 手绘本主题，右侧三枚书签可查找会话、挑贴纸和写便签。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "sheny5954-wq/dsh-theme-bikini-bottom",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Bikini Bottom theme for the DeepSeek Harness Web GUI: palette, bubbles, fish, and a SpongeBob companion.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "Shirolin/dsh-theme-splat-ui",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "SPLAT-STREET · DeepSeek Harness 主题（斯普拉遁风格）",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "shkelqiusa-hub/dsh-protocol-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "shoutingyihui/dsh-client-ui-netease-lyrics-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Netease CloudMusic lyric wallpaper plugin for the DeepSeek Harness Web UI",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ShuoweiFu/DSH-Theme-Engine",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Liquid glass theme engine for DeepSeek Harness - live desktop wallpaper behind the UI, 13-tap Gaussian blur on WebGL/WebGPU, adaptive ink, native Windows capture stream.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "sjnole/dsh-whale-dream",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 2,
+      "description": "DeepSeek Harness 主题插件：深海配色 + 字符鲸鱼背景 + 跃鲸启动屏（浅色/深色皮肤），Windows 桌面版可开置顶实况窗。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "sleeping112/dsh-spend-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "按「最近 1 小时消耗的 DeepSeek 余额」切换 DSH Web GUI 背景壁纸的插件。内置一套程序化生成的「深海情绪」素材（5 档 × 静态 WebP + 动态 WebM 循环视频），也支持自定义素材包。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "snow-palace/dsh-snowpalacetheme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "❄️ Snow Palace theme and font plugin for DeepSeek Harness (DSH).",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "sonruozimu/mbcc-console-wallpaper",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "MBCC console theme for DeepSeek Harness: skippable opening video plus a local wallpaper library (upload, slideshow, opacity, accent).",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Sostay/dsh-wallpaper",
@@ -582,6 +1649,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "stronglxp/dsh-doraemon-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "A Doraemon theme for DeepSeek Harness: recolors the app's accents to Doraemon blue in light and dark modes, and paints a Doraemon illustration behind the left sidebar and the conversation (blank home and history alike), with a translucent wash so text stays legible.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "sundeli123/dsh-theme-vs2017",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Visual Studio 2017 Dark grey palette for the DeepSeek Harness dark theme - one uniform #252526 sheet across sidebar, conversation and panels",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "surunlang-creator/dsh-client-ui-skin-runlang",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Runlang · 古风庭院动态壁纸皮肤 / courtyard-video skin for DeepSeek Harness: smoked glass, music player with drag-to-seek, wallpaper & music uploads, mint cat.",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "SuuuJV/dsh-wallpaper-engine",
       "sources": [
         "github-topic"
@@ -590,6 +1684,24 @@
       "description": "Use your own Wallpaper Engine library as the DeepSeek Harness app background, by compositing scene.pkg layers.",
       "discovered": "2026-10-17",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "svd748xyz/dsh-media-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH 本地媒体皮肤：把任意本地图片或视频铺成界面背景，七个维度实时可调，设置自动保存。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "The-Bluebu/dsh-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "DSH (DeepSeek Harness) dynamic wallpaper plugin - use your wallpaper as a full-screen dynamic background.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "tianyuec11-design/dsh-apple-liquid-glass",
@@ -612,6 +1724,15 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "TrLover1029/dsh-client-ui-skin-crimson-classroom",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "dsh-client-ui-skin-crimson-classroom插件",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "uckkk/dsh-color-palette",
       "sources": [
         "github-topic"
@@ -620,6 +1741,51 @@
       "description": "配色方案生成",
       "discovered": "2026-10-05",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "ugolnikov/dsh-gothic-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Gothic theme for the DeepSeek Harness Web UI: black, grey and burgundy palette with a cathedral-window brand mark",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "UmbrellaZG-2/DSH-theme-deepsea",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "dsh客户端美化主体",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "VanillaNahida/dsh-bluearchive-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "高还原度的 DeepSeek Harness 蔚蓝档案主题",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "vioeveann/dsh-rhine-lab-theme",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 莱茵生命主题（重制版）：基于 Galaxy-2001 的 MIT 项目重建，两套皮肤、顶栏标志与去水印背景。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "VoyagerXvoyagerx/dsh-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Semi-transparent photo wallpaper for the DeepSeek Harness Web GUI: daily rotation from any folder, manual switching, per-photo opacity.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "wangjiaxi/dsh-chat-wallpaper",
@@ -661,14 +1827,50 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
-      "repo": "WPH666-py/ai-new-skin",
+      "repo": "weilifox/dsh-Rill-industrial-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "工业电子风 DeepSeek Harness 皮肤：全直角、深蓝工作区、白字、鲸鱼字标、五套低饱和配色、可调壁纸与毛玻璃 · Industrial-electronics skin for DSH",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "wescien/dsh-lucien-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "宇宙无敌背景 · 7 套动态场景 + 星尘 / 流星 / 光标光晕 / 雪花，给 DeepSeek Harness 桌面端的壁纸插件",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "worsle37/dsh-ui-skin",
       "sources": [
         "github-topic"
       ],
       "stars": 0,
+      "description": "DSH desktop UI skin: static wallpaper, per-area glass transparency, accent/text colors, custom home headline.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "WPH666-py/ai-new-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
       "description": "AI 娘壁纸皮肤：65 张壁纸，一键设为 Harness 编辑器背景，或设为 Windows 桌面壁纸。",
       "discovered": "2026-11-15",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "WuCheng-cn/dsh-theme-rhine-lab",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "莱茵生命风格的非官方 DSH 主题，带动态 3D ∞ 纸带、磨砂玻璃界面和明暗模式。",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "Wuqiu-Ying/dsh-wtskin-project",
@@ -679,6 +1881,49 @@
       "description": "面向 DeepSeek Harness 的《战争雷霆》自定义涂装插件：四边形拾取器、声明式图层、支持 4K DDS 纹理与.blk 文件导出。本项目由DeepSeek在DSH上完成。War Thunder user-skin studio for DSH: quad picker, declarative layers, 4K DDS + .blk export.",
       "discovered": "2026-10-26",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "xenwithcode/xen-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "XEN THEME: tema pastel azul grisáceo para DeepSeek Harness con paleta ANSI, modo claro/oscuro y alto contraste.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "xerxescom/dsh-theme-cinnabar",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "xiabanxueai/dsh-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 3,
+      "description": "DeepSeek Harness 主题插件 · 30 款即插即用主题（零依赖 DSH 客户端插件 + 独立 CSS）/ 30-theme pack for DeepSeek Harness web UI",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "xiaotuchu/dsh-theme-island",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "Standalone Island theme for DeepSeek Harness, with light/dark support and native theme switching.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "xiaotuzi66/dsh-theme-pink-minimal",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
     },
     {
       "repo": "xiaoxiaohaigui/dsh-tui-theme",
@@ -701,6 +1946,23 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "XinpengWei/dsh-wechat-bg",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 1,
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "xuanlangzhu-hub/dsh-wallpaper-plugins",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 桌面端外观插件，支持鲸雾与鲸渊主题、透明背景和 Wallpaper Engine 动态壁纸。",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "xuhaibao999-a11y/dsh-whale-background",
       "sources": [
         "routed-from-plugins"
@@ -709,6 +1971,15 @@
       "description": "DSH 官方小鲸鱼游动背景 + 侧栏显示开关：官方 logo 剪影单只大鲸鱼，沿 S 形曲线巡游、自动转向、尾鳍摆动、周期喷水花，浅色/深色主题自适应",
       "discovered": "2026-11-03",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "XuYui/dsh-plugin-claude-code-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Claude Code 风格的 DeepSeek Harness Web GUI 皮肤：暖白纸感、衬线标题、真实用量卡片与可悬停的 token 热力图。A Claude Code-style skin for the DSH web GUI with a live local usage card.",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "yangcanbin31-coder/dsh-nazuna-wallpaper-engine",
@@ -721,6 +1992,33 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "yangyangxia2-lab/dsh-wallpaper-player",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: browse and play local Wallpaper Engine video wallpapers from a DSH settings page.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "yangyanlu06/dsh-douyin-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "抖音壁纸：粘贴一条抖音链接，DSH 的极简界面就变成它的播放背景。视频铺满窗口，界面像磨砂玻璃浮在上面。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "YL404/eggsoup-dsh-themes",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Theme manager for the DeepSeek Harness web UI: the fifteen-theme Nyx dark series, with preview cards on a dedicated Themes page in Settings",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "YorenZZZ/DeepseekHarness-Desktop-Skin",
       "sources": [
         "github-topic"
@@ -729,6 +2027,42 @@
       "description": "DeepSeek Harness 桌面版皮肤 —— 白骑士（非官方外部插件）",
       "discovered": "2026-10-17",
       "note": "installs into dsh (plugin/package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "YunxiZheng/dsh-wallpaper-background",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: use Wallpaper Engine wallpapers as the conversation background (video, live web, recorded scene).",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "yusiwen/dsh-web-theme-nord",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "Nord color theme for the DeepSeek Harness Web GUI: Snow Storm light, Polar Night dark, Frost accents, and Aurora syntax colors.",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "z908796-yazi/dsh-multi-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "用 DSH 自己写的壁纸插件：把聊天背景换成壁纸，自带多个壁纸源，聊天话题旁按钮切浅/深，设置里可调自动切换时间、预载张数和透光率；另有只看图、了解（简介+原图链接）、缩放。",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "zcslack17858645276-del/dsh-theme-tuner",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH 配色编辑器插件：像 Codex 外观设置一样自定义强调色 / 背景 / 前景（Cordis client plugin）",
+      "discovered": "2026-12-08"
     },
     {
       "repo": "zdt3476/dsh-simplify-theme",
@@ -745,7 +2079,7 @@
       "sources": [
         "routed-from-plugins"
       ],
-      "stars": 1,
+      "stars": 2,
       "discovered": "2026-11-02",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
@@ -770,6 +2104,60 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
+      "repo": "zhang24xiao/dsh-skin-studio",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Five-skin visual style studio for the DeepSeek Harness web GUI — pixel terminal, neon night, paper ink, frosted glass, moss, plus native reset. · DSH Web 视觉风格工坊",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "zhaofish3-hash/dsh-nightcord-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "PJSK《25時、ナイトコードで。》同人配色皮肤（DSH / DeepSeek Harness）· 纯 CSS 皮肤，明暗双主题",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "zhsilent0035/dsh-voyage-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "Space voyage theme for DeepSeek Harness — reasoning effort as orbital altitude (远航太空主题插件)",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "zmq6931/dsh-neon-theme-ad",
+      "sources": [
+        "routed-from-plugins"
+      ],
+      "stars": 0,
+      "description": "Neon theme engine for DeepSeek Harness: animated backdrops, breathing neon frame, free wallpaper libraries with live video and anime highlight clips",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "ZttsZfts/dsh-window-wallpaper",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "大肥鱼的背景壁纸插件",
+      "discovered": "2026-12-08"
+    },
+    {
+      "repo": "zuoyunlai/dsh-zhuoer-theme",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 21,
+      "description": "在聊天框里一句话生成整套 DSH 配色：12 套内置主题 + 12 套风格预设 + 自定义编辑器（取色 / AI 生成），纯本地 token 注入，界面支持 8 种语言",
+      "discovered": "2026-12-08"
+    },
+    {
       "repo": "zus12873/dsh-cinematic-wallpaper",
       "sources": [
         "github-topic"
@@ -778,6 +2166,14 @@
       "description": "Cinematic intro and live wallpaper for the DeepSeek Harness (DSH) web UI: a character awakens on every page load, then stays behind the UI as an animated background with adaptive text colours.",
       "discovered": "2026-10-26",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "ZzxX0423/dsh-jarvis-skin",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-08"
     },
     {
       "repo": "zzzzym7018/dsh-fudan-status-wallpaper",
