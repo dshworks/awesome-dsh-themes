@@ -8,7 +8,7 @@
   <img src="docs/assets/banner.svg" alt="A whale diving through a bioluminescent sea of dsh themes" width="800">
 </p>
 
-A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1085 entries, 36 with live in-browser previews, 1046 verified against a dsh release.
+A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1086 entries, 36 with live in-browser previews, 1046 verified against a dsh release.
 
 **[Open the live gallery](https://dsh.works/awesome-dsh-themes/)** — wild whales, token seas, and a little ❤️. Welcome.
 
@@ -10438,6 +10438,20 @@ dsh plugin --profile web add github:wenyixiaoqingnian/ds-mobile-skin
 ```
 
 **Repo:** [wenyixiaoqingnian/ds-mobile-skin](https://github.com/wenyixiaoqingnian/ds-mobile-skin/tree/HEAD/plugin) · **dsh:** 0.1.1-rc.2 · **Proof:** [plugin/package.json#dsh.bundle](https://github.com/wenyixiaoqingnian/ds-mobile-skin/blob/HEAD/plugin/package.json)
+
+### [DSH aihong](https://github.com/AiNaer/dsh-aihong-skin)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+aihong&scheme=dark"><img src="https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp" width="360" alt="DSH aihong preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+aihong&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Three illustrated Chinese themes for DeepSeek Harness Desktop and Web. Switch in Settings, follow the light or dark appearance, and retain preferences per scene.
+
+```sh
+dsh plugin --profile web add github:AiNaer/dsh-aihong-skin
+```
+
+**Repo:** [AiNaer/dsh-aihong-skin](https://github.com/AiNaer/dsh-aihong-skin) · **dsh:** 0.3.0-rc.2 · **Proof:** [package.json#dsh.client](https://github.com/AiNaer/dsh-aihong-skin/blob/HEAD/package.json)
 
 ### [dsh_Rhine_Lab_theme](https://github.com/ReLuckyLucy/dsh-Rhine-Lab-theme)
 
