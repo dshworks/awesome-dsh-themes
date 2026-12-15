@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "themes": [
     {
       "name": "Arknights-flavor-theme",
@@ -14762,6 +14762,20 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "零一·凌界｜零一 AI 日新社专属 DSH 黑白机械终端主题，含动态数据雨与桌面入场衔接",
       "preview": "https://raw.githubusercontent.com/XiaoSiKe/zero-one-lingjie-theme/HEAD/docs/screenshots/desktop-preview.jpg"
+    },
+    {
+      "name": "DSH aihong",
+      "repo": "AiNaer/dsh-aihong-skin",
+      "description": "Three illustrated Chinese themes for DeepSeek Harness Desktop and Web. Switch in Settings, follow the light or dark appearance, and retain preferences per scene.",
+      "kind": "skin",
+      "category": "skin",
+      "official": false,
+      "status": "unverified",
+      "added": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "verifiedAgainst": "0.3.0-rc.2",
+      "evidence": "package.json#dsh.client",
+      "preview": "https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp"
     }
   ]
 }
