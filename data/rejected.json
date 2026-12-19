@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-19",
   "rejected": [
     {
       "repo": "123twtd/dsh-skin-manager",
       "reason": "a skin *manager*, not a skin — it ships no stylesheet of its own; belongs in awesome-dsh-plugins — routed there via data/routed-to-plugins.json",
       "date": "2026-09-09"
+    },
+    {
+      "repo": "AiNaer/dsh-aihong-skin",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.2-rc.5 || 0.3.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "bigm4ngo/dsh-skins",
@@ -66,8 +72,8 @@
     {
       "repo": "late-autumn-gif/dsh-wallpaper-bridge",
       "reason": "repo gone (404) at triage time",
-      "date": "2026-10-26",
-      "recheckAfter": "2026-12-10"
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "lucky01222/dsh-workbench-theme",
@@ -87,6 +93,12 @@
       "date": "2026-09-09"
     },
     {
+      "repo": "Rafistiev/dsh-skin-groups",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.3.0-rc.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
+    },
+    {
       "repo": "Renakoni/awesome-dsh-themes",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
@@ -95,8 +107,8 @@
     {
       "repo": "rmyou/wallpaper-engine-static",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
-      "date": "2026-11-02",
-      "recheckAfter": "2026-12-17"
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "sayzwx/dsh-custom-model",
@@ -106,8 +118,8 @@
     {
       "repo": "sly7783/lively-wallpaper-guide",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
-      "date": "2026-10-26",
-      "recheckAfter": "2026-12-10"
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "ssf13546/dsh-delta-theme",
@@ -116,10 +128,10 @@
       "recheckAfter": "2026-12-22"
     },
     {
-      "repo": "stronglxp/dsh-doraemon-theme",
-      "reason": "dsh 0.2.2-rc.5 refuses to install it: package.json {\"engines.dsh\":\"^0.2.3-alpha.3\"} exclude 0.2.2-rc.5 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-08",
-      "recheckAfter": "2027-01-22"
+      "repo": "TimKingNF/dsh-dark-gril-theme",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.2-rc.2 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "uckkk/dsh-color-palette",
@@ -139,10 +151,10 @@
       "recheckAfter": "2027-01-22"
     },
     {
-      "repo": "zhang24xiao/dsh-skin-studio",
-      "reason": "dsh 0.2.2-rc.5 refuses to install it: package.json {\"engines.dsh\":\">=0.2.3-alpha.2\"} exclude 0.2.2-rc.5 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-08",
-      "recheckAfter": "2027-01-22"
+      "repo": "yudaxia1/dsh-jellyfish-background",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: plugins/jellyfish/package.json {\"engines.dsh\":\"0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-19",
+      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "zhangguiping-xydt/dsh-skin-studio",
@@ -161,5 +173,5 @@
       "recheckAfter": "2026-12-22"
     }
   ],
-  "count": 28
+  "count": 30
 }

@@ -217,7 +217,45 @@ const TOKEN = process.env.GITHUB_TOKEN ?? "";
 // refuses 94: eight whose range or version list starts after rc.1 now pass,
 // none now fail. Of the 12-06 queue's 215 readable manifests, 13 pass that
 // rc.1 refused.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.5";
+//
+// 2026-12-19: re-read at 0.3.0-rc.4 (npm `latest` and `next` since
+// 2026-12-17, npm time 12:17:16Z, tag dsh-v0.3.0-rc.4 22a53e17f6) against
+// 0.2.2-rc.5 (9c2670d3bc, an ancestor, as is 0.2.3-alpha.4). Token lane:
+// styles/ declares 453 `--dsw-*` tokens where it declared 450. Three added
+// (`--dsw-alias-bg-presentation-stage`, `--dsw-alias-appearance-selected-fill`
+// and `-border`), none removed, no existing declaration changed (the styles/
+// diff removes no declaration line); scrollbar.css registers
+// `--dsh-scrollbar-thumb{,-hover}` as `<color>` properties. One token lost its
+// only reader: `--dsw-alias-bg-overlay` painted the ask-user option number
+// badge, which now reads `--dsw-alias-bg-module-platform`; of dshthemes' 533
+// frozen sheets, 196 set the old one and 45 of those set no module-platform.
+// ThemeRuntime lane: same package name and exports, still `export class
+// ThemeRuntime` with `overrideTokens`; ui-theme now also publishes the
+// `useTheme` standard prop (upgrade guide v0.2.3-alpha.2/theme-standard-prop).
+// Its stock sheets are no longer appended by its own apply() as `<style
+// data-plugin-css>`: they are module stylesheets that ui-renderer installs in
+// document.head as `<style data-plugin data-path>`. Install lane:
+// plugin-compatibility.ts is byte-identical (2e4ca5736a, sha256 3aaddccc...);
+// plugin-manager operations.ts is byte-identical, so a package without
+// `dsh.bundle` is still refused; package-manifest types.ts is byte-identical,
+// so `dsh.client.inject` is still a list of package names. bundle-platform.ts
+// changed one line (the error keeps `platforms` as a field): same check, same
+// names, so platformRefusal() below is unchanged. Hash lane: 152 of rc.5's 156
+// `xxxxxx_` module prefixes kept (QsffPG_ ui-jobs and ZKlsPq_ ui-subagent
+// gone, and dsh-client-ui-settings-plugins and -settings-plugin-inventory are
+// gone with theirs); of the 57 frozen sheets that hit a live rc.5 class, 48
+// keep every target, 9 lose some, none lose all. The shell packages rc.5
+// compiled into dsh-web-frontend (ui-primitives, ui-slots, ui-dockkit) ship as
+// their own packages with `xxxxxx_` names (upgrade guide
+// v0.2.3-alpha.2/client-packages-dynamic-plugins), and web-frontend's
+// vite-named `_name_hash_n` classes drop from 380 to 8; 8 frozen sheets aimed
+// at one or two of the 372 lose those targets. Runtime: of 1005 readable
+// listed manifests, rc.5 refuses 107 and rc.4 refuses 158: 66 whose range
+// stops below 0.3.0 (`^0.2.x`, `<0.3.0-0`, exact lists) now fail, 15 that
+// start at a 0.3.0 prerelease now pass. Of the 12-19 queue's 167 readable
+// manifests, 28 pass that rc.5 refused and 19 fail that rc.5 admitted. Rows
+// already listed keep their stamp, as with every bump.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.3.0-rc.4";
 
 const argv = process.argv.slice(2);
 const has = (f) => argv.includes(f);
@@ -347,7 +385,11 @@ const SCRIPT_FILE = /\.(js|mjs|cjs|ts|tsx|jsx)$/i;
 // The suffix form takes the same five words (2026-11-07): once a single-quoted
 // key counted, AtlacherCoder/dsh-wallpaper was admitted on
 // `tools/client-syntax-check.mjs`, whose hit is `/'--dsw-x':/g` in an assert.
-const TEST_FILE = /(^|\/)(tests?|__tests__|spec)\/|(^|\/)(test|spec|check|verify|smoke)[-_.][^/]*$|[-_.](test|spec|check|verify|smoke)\.[a-z]+$/i;
+// `probe` is the fifth, in both forms (2026-12-19): on 2026-12-08
+// Mr-Y-LYB/liquid-glass-skin was admitted on `scripts/probe-claude-branch.mjs`,
+// a development script the package does not ship, and was re-pointed by hand
+// to its `lib/client.js`.
+const TEST_FILE = /(^|\/)(tests?|__tests__|spec)\/|(^|\/)(test|spec|check|verify|smoke|probe)[-_.][^/]*$|[-_.](test|spec|check|verify|smoke|probe)\.[a-z]+$/i;
 const STYLE_FILE = /\.(css|scss|less)$/i;
 // Token skins ship as JSON override maps as often as stylesheets.
 const TOKEN_JSON = /(theme|skin|token|palette|colou?rs?)[^/]*\.json$/i;

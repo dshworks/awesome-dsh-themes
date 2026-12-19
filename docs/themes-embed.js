@@ -1,6 +1,6 @@
 window.__THEMES__ = {
   "$schema": "./schema.json",
-  "updated": "2026-12-08",
+  "updated": "2026-12-19",
   "themes": [
     {
       "name": "Arknights-flavor-theme",
@@ -29,6 +29,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-08-20",
       "verifiedAgainst": "0.1.0-rc.8",
       "description": "一个适用于deepseek-harness的明日方舟背景插件"
+    },
+    {
+      "name": "astra-skin",
+      "repo": "chinleez/astra-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Astra Terminal: a sci-fi skin for DeepSeek Harness with an animated holographic corner robot and synthesized sound effects."
     },
     {
       "name": "ATRI-Theme-DSH",
@@ -84,6 +97,20 @@ window.__THEMES__ = {
       "description": "Blue Archive style UI Theme for DeepSeek Harness"
     },
     {
+      "name": "byron-theme",
+      "repo": "ByronYe/byron-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "One Dark theme and appearance workbench for the DeepSeek Harness Web GUI, with layout, typography, zoom, and newline controls.",
+      "preview": "https://raw.githubusercontent.com/ByronYe/byron-theme/HEAD/assets/screenshots/01-theme-panel.png"
+    },
+    {
       "name": "calliope-ink-skin",
       "repo": "BellIvan/calliope-ink-skin",
       "official": false,
@@ -136,6 +163,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-17",
       "verifiedAgainst": "0.2.0-rc.2",
       "description": "DSH 暖纸外观皮肤插件：Claude Desktop 暖白纸配色 + 更纱黑体两层字体（D143 absoulutely-chuanban 的 DSH 原生插件版，D148 Phase 1）"
+    },
+    {
+      "name": "ClannadTheme",
+      "repo": "DX3906-0/ClannadTheme",
+      "path": "dsh",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "dsh/package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "把《CLANNAD》的坂道搬进你的工作台 — 六位角色主题，支持 WorkBuddy 与 DeepSeek Harness（DSH）"
     },
     {
       "name": "claude-parchment-theme",
@@ -423,6 +464,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "Anime background skin for the DeepSeek Harness Web UI"
+    },
+    {
+      "name": "deepseek-harness-theme-abyssal-whale",
+      "repo": "TheStreamCode/deepseek-harness-theme-abyssal-whale",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "OLED-first static pixel-art theme for DeepSeek Harness, with a hero whale, whale-tail chat backdrop, composer halo and Free Search palette"
     },
     {
       "name": "deepseek-harness-theme-linen",
@@ -766,6 +820,19 @@ window.__THEMES__ = {
       "description": "Aemeath (Wuthering Waves) terminal theme for DSH: pixel window frame, holographic portrait card, 4K splash, starlight backdrop and a pink/cyan UI skin."
     },
     {
+      "name": "dsh-air-glass-theme",
+      "repo": "A1311981684/dsh-air-glass-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Air Glass — an Apple-inspired air-and-glass theme for the DeepSeek Harness web UI."
+    },
+    {
       "name": "dsh-air-theme",
       "repo": "Okazaki01/dsh-air-theme",
       "official": false,
@@ -928,6 +995,19 @@ window.__THEMES__ = {
       "description": "DeepSeek Harness (DSH) optical prism theme with WebGL2 horizon aurora & matrix ripple field, Codex-calibrated pastel rainbow typography, frosted glass pull-up, Obsidian Prism physical water vial & 4 pixel mascots, and Codex color-shifting effort slider."
     },
     {
+      "name": "dsh-antigravity-theme",
+      "repo": "DawnFz/dsh-antigravity-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Google Antigravity 风格的 DSH 主题插件，提供双色界面、悬浮画布、250px 侧栏、模型厂商图标、离线字体、Markdown 排版、输入框平滑光标和本地消息轻盈入场（实验性）。"
+    },
+    {
       "name": "dsh-any-background",
       "repo": "Tkingxiao/dsh-any-background",
       "official": false,
@@ -947,12 +1027,12 @@ window.__THEMES__ = {
       "official": false,
       "kind": "skin",
       "category": "tokens",
-      "status": "broken",
+      "status": "verified",
+      "evidence": "package.json#peerDependencies.@deepseek-ai/dsh-client-ui-theme",
       "added": "2026-09-29",
       "lastVerified": "2026-09-29",
       "verifiedAgainst": "0.1.7-rc.2",
-      "description": "Appearance plugin for DeepSeek Harness: custom theme color (PS-style color wheel), background wallpaper with opacity/blur controls, and separate main/settings interface opacity.",
-      "notes": "repository returns 404 as of 2026-11-16"
+      "description": "Appearance plugin for DeepSeek Harness: custom theme color (PS-style color wheel), background wallpaper with opacity/blur controls, and separate main/settings interface opacity."
     },
     {
       "name": "dsh-aqua",
@@ -1021,6 +1101,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-08-18",
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "An original high-key prismatic memory theme for the DeepSeek Harness web UI."
+    },
+    {
+      "name": "dsh-arknights-skins",
+      "repo": "Nuo-cl/dsh-arknights-skins",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "skins/rhine-lab/boot/page.css#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Arknights faction skins for DeepSeek Harness (DSH). Unofficial fan work. Included so far: Rhine Lab · RHINE OS.",
+      "preview": "https://raw.githubusercontent.com/Nuo-cl/dsh-arknights-skins/HEAD/docs/media/social-preview.png"
     },
     {
       "name": "dsh-arknights-theme",
@@ -1154,6 +1248,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "DSH 动态插件：深黑冷色调主题 + 星网/极光背景 + 动态/静态背景模式开关",
       "license": "MIT"
+    },
+    {
+      "name": "dsh-aurora-theme-11948681",
+      "repo": "1194868144/dsh-aurora-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "lib/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Dual-mode Aurora Frost (light) and Aurora Night (dark) glassmorphism theme for DeepSeek Harness with prism shooting stars, black-line Claude-chan brand icon, and collision-free swimming pixel whale-girls."
     },
     {
       "name": "dsh-aurora-wallpaper",
@@ -1429,13 +1536,12 @@ window.__THEMES__ = {
       "official": false,
       "kind": "skin",
       "category": "tokens",
-      "status": "verified",
-      "evidence": "skins/base16-ayu-light/skin.css#--dsw-tokens",
+      "status": "broken",
       "added": "2026-09-18",
       "lastVerified": "2026-09-18",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "配色方案，作为 DSH Web GUI 皮肤（ 的 v2 纯资产皮肤目录）。",
-      "preview": "https://raw.githubusercontent.com/clevebitr/dsh-base16-skins/HEAD/skins/base16-nord/preview/dark.jpg"
+      "notes": "repository returns 404 as of 2026-12-08"
     },
     {
       "name": "dsh-beauty-skins",
@@ -1451,6 +1557,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "给 DeepSeek Harness 用的美女系列皮肤：设置里从 哲风壁纸 拉预览网格，点一张即应用，配色从壁纸提取。支持动态壁纸，也保留自定义选图。",
       "preview": "https://raw.githubusercontent.com/XieRW/dsh-beauty-skins/HEAD/docs/screenshot.png"
+    },
+    {
+      "name": "dsh-beauty-wallpaper",
+      "repo": "hpuhsp/dsh-beauty-wallpaper",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Give your DSH session window a view: five animated scenes or your own photos and GIFs, shown behind the session area with a readability slider."
     },
     {
       "name": "dsh-beige-theme",
@@ -1977,6 +2096,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-04",
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "给 DSH 聊天换背景：深浅遮罩、毛玻璃、CSS 动画、字体与 emoji 图标，全部实时预览并持久保存。"
+    },
+    {
+      "name": "dsh-chat-themes",
+      "repo": "sghoztpc/dsh-chat-themes",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Aohkne/ai-chat-themes for DeepSeek Harness: 12 live ASCII wallpapers and 5 colour themes through the theme token API, plus 12 sample themes written for the harness, and a studio in Settings"
     },
     {
       "name": "dsh-chat-wallpaper",
@@ -2605,6 +2737,19 @@ window.__THEMES__ = {
       "license": "MIT"
     },
     {
+      "name": "dsh-codex-style",
+      "repo": "ziyingzhishang/dsh-codex-style",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Codex-style theme and appearance settings for the DeepSeek Harness Web UI: 8 paired light/dark palettes, an icon rail, a custom sidebar logo, and live controls for fonts, sizes, content width, contrast, and motion."
+    },
+    {
       "name": "dsh-codex-theme",
       "repo": "Lxd-Ashe/dsh-codex-theme",
       "official": false,
@@ -2681,6 +2826,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-02",
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "Columbina themed glassmorphism skin for DeepSeek Harness — patch edition: theme-takeover switch, background upload with blur/clarity sliders, editable hero title."
+    },
+    {
+      "name": "dsh-columbina-theme-xiaozunx",
+      "repo": "xiaozunxi/dsh-columbina-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Columbina - Dove Beneath the Moon, an unofficial Genshin Impact fan theme for DeepSeek Harness, light and dark."
     },
     {
       "name": "dsh-comic-skin",
@@ -2929,6 +3087,21 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-18",
       "verifiedAgainst": "0.2.0-rc.2",
       "description": "可自定义的 DSH 外观主题：壁纸、明暗两套配色（十六进制）、主题名称与描述、欢迎语、明暗模式名称、六款表情与表情名称，均可改并支持配置文件导入导出；聊天框效果为高斯模糊开关 + 高级模糊开关"
+    },
+    {
+      "name": "dsh-custom-theme-nzyaltai",
+      "repo": "nzyaltair/dsh-custom-theme",
+      "npm": "@nzyaltair/dsh-custom-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#peerDependencies.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Custom theme studio plugin for DeepSeek Harness WebUI: multi-profile theme library, scheduled rotation, tiling & composition modes, directional scrims, glassmorphism, and per-profile overrides.",
+      "install": "dsh plugin --profile web add @nzyaltair/dsh-custom-theme"
     },
     {
       "name": "dsh-custom-theme-yogemow",
@@ -3338,6 +3511,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/Chang-An2002/dsh-diy-skin/HEAD/preview/art/meme.webp"
     },
     {
+      "name": "dsh-doraemon-theme",
+      "repo": "stronglxp/dsh-doraemon-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Recolors DeepSeek Harness accents to Doraemon blue and paints a Doraemon illustration behind the sidebar and conversation."
+    },
+    {
       "name": "dsh-douyin-wallpaper",
       "repo": "yangyanlu06/dsh-douyin-wallpaper",
       "official": false,
@@ -3377,6 +3563,22 @@ window.__THEMES__ = {
       "description": "DeepSeek Harness 换肤插件 (Dream Skin for DeepSeek Harness): curated --dsw-alias-* theme presets, a custom translucent wallpaper with opacity/blur controls, theme-pack import/export + share links",
       "license": "MIT",
       "notes": "repository returns 404 as of 2026-11-16"
+    },
+    {
+      "name": "dsh-dream-skin-damonyan",
+      "repo": "DamonYanglong/dsh-dream-skin",
+      "npm": "dsh-dream-skin-gallery",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "src/client/skeleton.css#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Background-image skin plugin for the DeepSeek Harness web GUI: asset-pipeline backgrounds + ctx.theme override-layer token rebinding + scrim stylesheet, with ZIP import and a DreamSkin.cc gallery browser.",
+      "preview": "https://raw.githubusercontent.com/DamonYanglong/dsh-dream-skin/HEAD/docs/screenshots/home-gothic-dark.png",
+      "install": "dsh plugin --profile web add dsh-dream-skin-gallery"
     },
     {
       "name": "dsh-dream-skin-revoluti",
@@ -3471,6 +3673,19 @@ window.__THEMES__ = {
       "description": "Animated wallpaper plugin for DeepSeek Harness: 8 built-in canvas backgrounds (particles, meteor shower, starfield, waves, rain, bubbles, matrix, aurora) plus custom video import, with speed/density/opacity/blur controls and durable localStorage persistence"
     },
     {
+      "name": "dsh-easy-style",
+      "repo": "ArstraOBY/dsh-easy-style",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Two style packs, dynamic wallpapers, zoom, readability controls, and Windows desktop conveniences for the DeepSeek Harness Web UI."
+    },
+    {
       "name": "dsh-elon-skin",
       "repo": "kingOfSoySauce/dsh-elon-skin",
       "official": false,
@@ -3496,6 +3711,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.1.0-rc.8",
       "description": "The Terminal — an unofficial Arknights: Endfield-inspired theme for the DeepSeek Harness Web UI with usage monitoring wigdet.",
       "preview": "https://raw.githubusercontent.com/INnoVationEE/dsh-endfield-theme/HEAD/docs/field-terminal-preview.png"
+    },
+    {
+      "name": "dsh-endfield-theme-azex000",
+      "repo": "AZEX000/dsh-endfield-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Harness Editorial — Cold Forge industrial skin for the DeepSeek Harness Web UI: light steel & dark graphite, signal orange, Archivo type, word-slit hero and click pulse."
     },
     {
       "name": "dsh-endfield-theme-longxian",
@@ -3536,6 +3764,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-16",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "Four EVA skins (UNIT-02 / UNIT-00 / UNIT-01 / UNIT-08) for the DeepSeek Harness desktop app: boot sequence, palette, sidebar, frame, in-app switcher."
+    },
+    {
+      "name": "dsh-eva-theme",
+      "repo": "aliasmaya/dsh-eva-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Evangelion skin for DeepSeek Harness Desktop: an Original orange-on-black dark scheme and a DeepSeek-blue-on-white light scheme, with a tactical status bar, scanline texture and a hex-field empty state."
     },
     {
       "name": "dsh-eva-theme-plugin",
@@ -3795,6 +4036,19 @@ window.__THEMES__ = {
       "description": "Flash Skin: a session-state-driven portrait skin for DeepSeek Harness whose backdrop swaps character portraits with the session state. In composite mode a score is computed in real time from token usage, context pressure, reasoning effort and token speed, mapped straight onto the group's actual frame count…"
     },
     {
+      "name": "dsh-flow-skin",
+      "repo": "Xiaokang-one/dsh-flow-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "深色液态玻璃 + 缓慢流动的蓝光背景。「设置 → 通用 → 外观」里多一张「流光」卡，和浅色/深色/跟随系统四选一。只改外观。"
+    },
+    {
       "name": "dsh-folder-wallpaper",
       "repo": "feng183043996/dsh-folder-wallpaper",
       "official": false,
@@ -3945,6 +4199,19 @@ window.__THEMES__ = {
       "description": "GIRLS BAND CRY / 空の箱 — animated wallpaper and DeepSeek Harness glass theme"
     },
     {
+      "name": "dsh-geist-theme",
+      "repo": "IdrisMalik/dsh-geist-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "The Geist design system as a native DSH theme: palette, typography, radii, shadows, and interaction states for light and dark."
+    },
+    {
       "name": "dsh-gemini-cat-theme",
       "repo": "StevenYang37/dsh-gemini-cat-theme",
       "official": false,
@@ -4027,6 +4294,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "Custom background (images / GIFs / animated wallpapers) plugin for the DeepSeek Harness (DSH) Web GUI: an enable switch plus a local asset library, with separate display mechanisms for the official theme and skin-center skins."
+    },
+    {
+      "name": "dsh-ginkgo-theme",
+      "repo": "16bh/dsh-ginkgo-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "沉浸式银杏林、暖金阅读遮罩与缓落银杏叶的 DSH 主题。"
     },
     {
       "name": "dsh-glass-mood-theme",
@@ -4270,6 +4550,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/AsahiMoon/dsh-hakimi-theme/HEAD/assets/hero.webp"
     },
     {
+      "name": "dsh-hakimi-theme-ff0724",
+      "repo": "ff0724/dsh-hakimi-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "companion",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DeepSeek Harness (DSH) 原生主题与哈基米桌宠插件：内置 6 套皮肤、主题轮盘、鼠标粒子特效、站内 2D 桌宠与独立 3D 悬浮窗。"
+    },
+    {
       "name": "dsh-hanami-theme",
       "repo": "wangjacks/dsh-hanami-theme",
       "official": false,
@@ -4296,6 +4589,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-17",
       "verifiedAgainst": "0.2.0-rc.2",
       "description": "手绘素描风皮肤：纸 + 墨的单色观感 —— 墨黑强调色、牛皮纸颗粒、马克笔轻描边、铅笔细线、楷体标题。"
+    },
+    {
+      "name": "dsh-harunosakura-theme",
+      "repo": "anise0x7c/dsh-harunosakura-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Haruno Sakura color themes for the DeepSeek Harness Web GUI"
     },
     {
       "name": "dsh-helloai-theme",
@@ -4458,6 +4764,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "Auto-detected, user-customizable icons for DeepSeek Harness settings and sidebar surfaces."
+    },
+    {
+      "name": "DSH-ideal-studio",
+      "repo": "xiaokuoluo1993/DSH-ideal-studio",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DSH-ideal studio is the interface layer for a local-first ideal designer workbench on DeepSeek Harness: frosted glass surfaces, an adaptive context dock with an optional unified token-saver strip, eleven accent palettes, seven synthesized sound sets including a sub-heavy piano (task-failure cue included)…"
     },
     {
       "name": "dsh-illuminating-skin",
@@ -4627,12 +4946,12 @@ window.__THEMES__ = {
       "official": false,
       "kind": "skin",
       "category": "tokens",
-      "status": "verified",
-      "evidence": "client.js#--dsw-tokens",
+      "status": "broken",
       "added": "2026-11-16",
       "lastVerified": "2026-11-16",
       "verifiedAgainst": "0.2.2-rc.1",
-      "description": "J.A.R.V.I.S. HUD skin and arc-reactor boot sequence for the DSH web client."
+      "description": "J.A.R.V.I.S. HUD skin and arc-reactor boot sequence for the DSH web client.",
+      "notes": "repository returns 404 as of 2026-12-08"
     },
     {
       "name": "dsh-jcc-theme",
@@ -4641,7 +4960,7 @@ window.__THEMES__ = {
       "kind": "skin",
       "category": "tokens",
       "status": "verified",
-      "evidence": "preview/tokens.css#--dsw-tokens",
+      "evidence": "client/index.js#--dsw-tokens",
       "added": "2026-10-18",
       "lastVerified": "2026-10-18",
       "verifiedAgainst": "0.2.0-rc.2",
@@ -4894,6 +5213,20 @@ window.__THEMES__ = {
       "description": "用紫罗兰与丁香紫色系为 DeepSeek Harness 网页界面换肤。浅色模式是淡紫表面配深紫主按钮、链接与焦点环，深色模式是近黑紫表面配淡紫主按钮。用户消息气泡是很淡的丁香色、以丁香紫描边，选中与悬停也用丁香紫。会话右侧轮次导航条上，「当前轮次」是淡紫，鼠标悬停或键盘聚焦的那一条略强一些；滚动条滑块改用更深的紫灰，悬停时更醒目。覆盖表面、文字、边框、按钮、菜单、代码块、侧边栏与滚动条，跟随「外观」设置，启用后立即生效。成功、警告、错误等状态色保持原值，语法高亮、文件差异、JSON 树与文档预览表面也沿用原配色。关闭方式：打开「插件」页面停用「丁香皮肤」，配色立即恢复。"
     },
     {
+      "name": "dsh-liquid-glass",
+      "repo": "LebedkaX/dsh-liquid-glass",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "theme.css#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Two switchable liquid-glass themes for the DeepSeek Harness web interface: Ice and Warm Charcoal.",
+      "preview": "https://raw.githubusercontent.com/LebedkaX/dsh-liquid-glass/HEAD/assets/screenshots/ice.webp"
+    },
+    {
       "name": "DSH-Liquid-Glass-Theme",
       "repo": "SuperSgdk/DSH-Liquid-Glass-Theme",
       "official": false,
@@ -5041,6 +5374,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "Capybara Lulu skin for the dsh web UI: cream-coffee light and warm-night dark token palettes, plus a corner pet with wave and sway animations.",
       "preview": "https://raw.githubusercontent.com/shaoqing404/dsh-lulu-theme/main/assets/lulu-compact-sheet.png"
+    },
+    {
+      "name": "dsh-lumatide",
+      "repo": "Xintao-H/dsh-lumatide",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "LumaTide · 光汐，为 DeepSeek Harness 提供四套配色、动态极光、字符涟漪和模型推理档位记忆。"
     },
     {
       "name": "dsh-luna-theme",
@@ -5347,6 +5693,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "Customizable independent-process desktop pet that stays quiet by default and pings at key moments.",
       "notes": "repository returns 404 as of 2026-10-26"
+    },
+    {
+      "name": "dsh-megastructure-theme",
+      "repo": "crispy-A/dsh-megastructure-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Megastructure art theme for DeepSeek Harness: a Dreamina-generated, moss-covered lunar ring over cobalt ridges and a greener lichen valley, with ink-blue surfaces."
     },
     {
       "name": "dsh-meow-cat",
@@ -5747,6 +6106,19 @@ window.__THEMES__ = {
       "description": "Neon theme engine for the DSH Web GUI: animated code-drawn backdrops, a breathing neon window frame, a glowing composer ring, ten skins with category rotation and time-of-day switching, and a wallpaper shelf (Wallhaven, Bing daily, Picsum, Mixkit live video, Sakugabooru anime highlights) with a local caching proxy…"
     },
     {
+      "name": "dsh-netease-theme",
+      "repo": "Junge859/dsh-netease-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "网易云光影主题：播放网易云音乐时按专辑封面取色生成流动光影背景，未播放时显示自定义背景图并自适应文字黑白；左侧栏底部提供设置入口。"
+    },
+    {
       "name": "dsh-neu-theme",
       "repo": "Lhy723/dsh-neu-theme",
       "official": false,
@@ -5796,7 +6168,8 @@ window.__THEMES__ = {
       "added": "2026-12-08",
       "lastVerified": "2026-12-08",
       "verifiedAgainst": "0.2.2-rc.5",
-      "description": "尼娅主题：近黑夜色与血红金调的明暗配色"
+      "description": "尼娅主题：近黑夜色与血红金调的明暗配色",
+      "notes": "As of 2026-12-19 the client entry its package.json exports (lib/client.js) is not in git, and there is no npm package or GitHub release."
     },
     {
       "name": "dsh-nightcord-skin",
@@ -5840,6 +6213,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "DSH 的夜书桌：把 Typewriter-Nocturne 的纸、灯与墨搬进浏览器——WebGL 双通道着色器渲染纸纹与辐照度，multiply 合成在界面之上，不含拟物打字机。适配 DSH 桌面版（设置落盘、可与 dsh-claude-style 叠加）。",
       "preview": "https://raw.githubusercontent.com/rinDBeans/dsh-nocturne/HEAD/docs/previews/ink-cursor.png"
+    },
+    {
+      "name": "dsh-noel-skin",
+      "repo": "YTR666-Creator/dsh-noel-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Evergreen Noël — a candlelit Christmas pine skin for DeepSeek Harness."
     },
     {
       "name": "dsh-nothing-skin",
@@ -6981,6 +7367,46 @@ window.__THEMES__ = {
       "description": "Protocol - a calm dark theme for DeepSeek Harness: animated silk wave, hairlines, Inter, opaque composer. DSH colours and DeepSeek blue stay intact."
     },
     {
+      "name": "dsh-prts-theme",
+      "repo": "Zyarino/dsh-prts-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "PRTS (Arknights terminal) theme for the DeepSeek Harness Web GUI: dark palette, redrawn controls, square progress meters, PRTS dropdowns and dialogs. Always-on while enabled; the built-in appearance switcher is hidden."
+    },
+    {
+      "name": "dsh-qinglan-skin",
+      "repo": "jinlinhu77-maker/dsh-qinglan-skin",
+      "path": "packages/christmas-snow",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "packages/christmas-snow/package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "青岚 · Mistveil — a pine-ink & rice-paper theme and Christmas snowfall decorations for DeepSeek Harness Desktop"
+    },
+    {
+      "name": "dsh-qoder-workbench-theme",
+      "repo": "bigguazi/dsh-qoder-workbench-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Qoder CN 0.6.9 的四套配色主题（森林、薄荷、蜜蜂、羊皮纸，各含明暗）映射到 DeepSeek Harness 的设计令牌。"
+    },
+    {
       "name": "dsh-qq-skin",
       "repo": "kevinnn04/dsh-qq-skin",
       "official": false,
@@ -7077,6 +7503,19 @@ window.__THEMES__ = {
       "description": "Raiden Inazuma Atelier / 稻妻雷电工房 — violet-gold acrylic DSH Web theme: light conservatory & dark electro stage, Raiden overlays, optional agent preset."
     },
     {
+      "name": "dsh-retro-bauhaus",
+      "repo": "vitcourse/dsh-retro-bauhaus",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "包豪斯几何主题：以圆、方、对角线与严格网格重组界面，使用无衬线字体、直角和平涂色块；沿用鼠尾草绿与天鹅绒紫两套主题色，支持浅色、灰色与深色外观。保留悬浮侧栏、本地 / SSH 工作区分区和可切换的几何底纹。"
+    },
+    {
       "name": "dsh-retro-pixel-themes",
       "repo": "P3terHan/dsh-retro-pixel-themes",
       "official": false,
@@ -7088,6 +7527,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-12-08",
       "verifiedAgainst": "0.2.2-rc.5",
       "description": "复古像素主题（Retro Pixel Themes）—— 在左侧边栏加入一个主题入口，可用十二种整体风格为整个应用换肤，含护眼暖纸色与七款像素风（终端、真实琥珀 CRT、冰蓝、品红、复古黑白电视、掌机、暮色沙丘）。"
+    },
+    {
+      "name": "dsh-retro-skeuomorphic",
+      "repo": "vitcourse/dsh-retro-skeuomorphic",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "复古拟物风格主题，五大亮点：① 悬浮侧栏——导航条改为 44px 垂直居中的毛玻璃胶囊，左侧栏折叠后依然常驻；② 本机 / SSH 分区——工具行两个图标按钮按每个会话自己的目录筛选，本地与远程互不混淆；③ 鼠标光效——侧栏边框、四张开始卡片边框、对话格子、开始页网点都会在指针附近亮起，离开即散；④ 鼠尾草绿 / 天鹅绒紫两套复古配色，一键切换并记住；⑤ 白 / 灰 / 黑三色主题循环（太阳、云、月亮三个图标），灰色档为浅色布局配更暗的灰阶。另含统一 R6 方角、细分隔的会话状态条、宋体字体栈、主栏向侧栏投射的阴影，以及对话与文件页铺满的 14.4px 格子背景。指针光效的坐标改用不继承的自定义属性并按帧合并写入…"
     },
     {
       "name": "dsh-retroGPT-skin",
@@ -7241,6 +7693,19 @@ window.__THEMES__ = {
       "description": "Sword Art Online / Aincrad style skin for DeepSeek Harness: holographic cyan system windows, corner brackets, scanline HUD, sharp-cornered HUD language, monospace numerals."
     },
     {
+      "name": "dsh-sapphire-skin",
+      "repo": "itachi456-glit/dsh-sapphire-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "蓝宝石光学美学 DSH 皮肤套件：4 套原创蓝宝石明暗主题、5 档强调色、3 档圆角、精工光学质感、阻尼动效、沉浸壁纸工作室与可折叠控制面板，一键还原官方外观，卸载零残留。"
+    },
+    {
       "name": "dsh-scenery-background",
       "repo": "soslowsnail/dsh-scenery-background",
       "official": false,
@@ -7319,6 +7784,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-26",
       "verifiedAgainst": "0.2.1-rc.2",
       "description": "「山栖」田园主题：把 DeepSeek Harness 接入真实的山湖昼夜与农人任务联动。"
+    },
+    {
+      "name": "dsh-shenhai-skin",
+      "repo": "FYTG-Sprite/dsh-shenhai-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "lib/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Dynamic video skin for DeepSeek Harness: loop a local video as a translucent, glass-tinted app wallpaper. · DSH 动态皮肤：将本地视频循环播放为半透明毛玻璃界面背景。",
+      "preview": "https://raw.githubusercontent.com/FYTG-Sprite/dsh-shenhai-skin/HEAD/docs/preview.webp"
     },
     {
       "name": "dsh-shuguang-skin",
@@ -7957,6 +8436,33 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-07",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "IM2005 - a 2005-era instant-messenger look for DeepSeek Harness (unofficial, original artwork only)."
+    },
+    {
+      "name": "dsh-skin-Iodine",
+      "repo": "lodineD/dsh-skin-Iodine",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "plugin/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Iodine skin: four on-demand backdrop loops behind glass surfaces, tinted with the Ink, Youlin, Caomo and Frost palettes for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-skin-kafka",
+      "repo": "yunyizhouId/dsh-skin-kafka",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.template.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "卡芙卡主题皮肤：紫黑金配色、15 张星穹铁道官方立绘轮播、烬火粒子与开屏卡片。",
+      "preview": "https://raw.githubusercontent.com/yunyizhouId/dsh-skin-kafka/HEAD/screenshots/01-key-art.png"
     },
     {
       "name": "dsh-skin-kaivenw",
@@ -8599,6 +9105,19 @@ window.__THEMES__ = {
       "description": "Create, manage, and share portable DeepSeek Harness skins."
     },
     {
+      "name": "dsh-skin-studio-socefeis",
+      "repo": "socefeisigy/dsh-skin-studio",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Skins for the DSH Web GUI: bundled palettes plus a custom image backdrop."
+    },
+    {
       "name": "DSH-Skin-Studio-tobewin",
       "repo": "ToBeWin/DSH-Skin-Studio",
       "official": false,
@@ -8623,6 +9142,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-16",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "DeepSeek Harness enhancement plugin: a custom background image with a frosted-glass scrim (backdrop blur), leaving the original theme untouched."
+    },
+    {
+      "name": "dsh-skin-studio-zhang24x",
+      "repo": "zhang24xiao/dsh-skin-studio",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#devDependencies.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Visual style studio for the DeepSeek Harness web GUI: a sidebar entry with five full-interface skins — pixel, neon, ink, glass and moss — plus a return to the native appearance. · DSH Web 视觉风格工坊：侧边栏入口，五套覆盖整个界面的皮肤（像素、霓虹、纸墨、玻璃、苔原），并可随时恢复原生外观。"
     },
     {
       "name": "dsh-skin-study",
@@ -8979,6 +9511,20 @@ window.__THEMES__ = {
       "description": "Smooth：DSH Web 界面皮肤 —— 统一配色、圆角与列表卡片，内置初雪白/玄铁黑等六种主题预设"
     },
     {
+      "name": "dsh-snowdown-theme",
+      "repo": "PandaHYY/dsh-snowdown-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Winter and Christmas theme for DeepSeek Harness: aurora background, falling snow, snow-topped inputs and bubbles, and Christmas decorations.",
+      "preview": "https://raw.githubusercontent.com/PandaHYY/dsh-snowdown-theme/HEAD/docs/preview.png"
+    },
+    {
       "name": "dsh-snowpalacetheme",
       "repo": "snow-palace/dsh-snowpalacetheme",
       "official": false,
@@ -9003,6 +9549,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-26",
       "verifiedAgainst": "0.2.1-rc.2",
       "description": "深空背景 (Deep Space Background) — DSH 全域通透沉浸式宇宙视界：界面彻底无模糊(0px blur)全透展现，优雅解决文字上滑遮挡，悬浮控制面板支持点击外部自动关闭，全景玻璃不透明度实时生效调节。"
+    },
+    {
+      "name": "dsh-spacex-theme",
+      "repo": "zhangteng0208/dsh-spacex-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "SpaceX-style black-and-white theme for the DeepSeek Harness web UI: pure-black canvas, hairline dividers, condensed uppercase display type, the 4/8/16/32 radius scale, and no shadows, blur, glow, gradient fills or accent colours."
     },
     {
       "name": "dsh-spend-wallpaper",
@@ -9235,6 +9794,20 @@ window.__THEMES__ = {
       "description": "爱弥斯主题 · AEMEATH Theme — 渐湖暮色樱花配色的 DeepSeek Harness Web 主题插件：全套 --dsw-* 设计令牌、对话背景立绘、Q 版徽章、像素海豹 favicon，装完即生效。"
     },
     {
+      "name": "dsh-theme-anastasia",
+      "repo": "Aviatorxx/dsh-theme-anastasia",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "runtime/theme.css#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Dynamic Genshin Impact Cryo Archon Tsaritsa (Anastasya / Anastasia) theme for DeepSeek Harness: 4 HD scenes with adaptive palettes, custom MP4/WebM/GIF video wallpapers, dual-canvas 60fps snow & cryo crystals, aurora shimmer, 3D mouse parallax, 1px silk composer halo, and light/dark frosted glass.",
+      "preview": "https://raw.githubusercontent.com/Aviatorxx/dsh-theme-anastasia/HEAD/assets/previews/live-demo.gif"
+    },
+    {
       "name": "dsh-theme-animal-island-ui",
       "repo": "Shirolin/dsh-theme-animal-island-ui",
       "official": false,
@@ -9246,6 +9819,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-07",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "A high-fidelity Animal Island inspired DSH Web skin with ThemeRuntime tokens and public slots"
+    },
+    {
+      "name": "dsh-theme-antigravity",
+      "repo": "16moonrise/dsh-theme-antigravity",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Antigravity Dark skin for DeepSeek Harness Desktop — pixel-sampled indigo-slate palette, double-ring glass composer bezel, sleek 24px user pill bubbles, and calm reading contrast.",
+      "preview": "https://raw.githubusercontent.com/16moonrise/dsh-theme-antigravity/HEAD/assets/preview-1.png"
     },
     {
       "name": "dsh-theme-ascetic",
@@ -9267,10 +9854,10 @@ window.__THEMES__ = {
       "kind": "skin",
       "category": "tokens",
       "status": "verified",
-      "evidence": "docs/palettes.json#--dsw-tokens",
+      "evidence": "client.js#--dsw-tokens",
       "added": "2026-11-02",
-      "lastVerified": "2026-11-02",
-      "verifiedAgainst": "0.2.1-rc.5",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
       "description": "Atlas: six material skins for the DeepSeek Harness Web GUI — one token engine derives the 119 --dsw-* alias tokens per appearance, light and dark, switched in-app. No images, no host route.",
       "preview": "https://raw.githubusercontent.com/John-20260101/dsh-theme-atlas/HEAD/assets/screenshots/00-hero-2400x1350.jpg"
     },
@@ -9507,6 +10094,32 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/dac114514/dsh-theme-center/HEAD/docs/screenshots/theme.png"
     },
     {
+      "name": "dsh-theme-chatgpt",
+      "repo": "yisiqi/dsh-theme-chatgpt",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "ChatGPT theme for DeepSeek Harness: a two-tier left sidebar with a primary icon rail beside the Workspace and Session list."
+    },
+    {
+      "name": "dsh-theme-claude-code",
+      "repo": "byok123g-debug/dsh-theme-claude-code",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Claude-flavored theme for DeepSeek Harness: daylight paper by default, one-click night mode, terracotta accent, Claude brand marks, corner-dots indicator, and a fake subscription UI."
+    },
+    {
       "name": "dsh-theme-claude-desktop",
       "repo": "gongshiyun/dsh-theme-claude-desktop",
       "official": false,
@@ -9722,6 +10335,33 @@ window.__THEMES__ = {
       "description": "Dodger-blue ballpark theme for the DeepSeek Harness web UI — a day and a night palette in LA Dodger blue with baseball-stitch red accents and a nod to #17, plus a settings switcher that remembers your pick."
     },
     {
+      "name": "dsh-theme-duo",
+      "repo": "byok123g-debug/dsh-theme-duo",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Claude Code and OpenAI Codex skins for DeepSeek Harness, switchable from Settings with a native option."
+    },
+    {
+      "name": "dsh-theme-edith",
+      "repo": "BlueFish-01/dsh-theme-edith",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "theme/edith.css#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DSH 主题 · EDITH：粉紫 CRT 动态 ASCII 背景 + 逐格还原的像素 EDITH 小人（余额 / 今日用量 HUD、点击信息面板、按住变降落伞拖动、松开像素烟尘落地）+ 像素字体",
+      "preview": "https://raw.githubusercontent.com/BlueFish-01/dsh-theme-edith/HEAD/_preview/05-dust.png"
+    },
+    {
       "name": "dsh-theme-eink-retro",
       "repo": "exoticknight/dsh-theme-eink-retro",
       "official": false,
@@ -9774,6 +10414,19 @@ window.__THEMES__ = {
       "description": "DeepSeek Harness web theme: the industrial editorial look of the Arknights: Endfield official site — cream paper, ink text, signal-yellow accents, zero radius."
     },
     {
+      "name": "dsh-theme-endfield-lczment",
+      "repo": "lczment/dsh-theme-endfield",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Arknights: Endfield (PRTS / Talos-II) full UI overhaul theme plugin for DeepSeek Harness, featuring dual official palettes, extracted fonts & UI textures, real Hermite AnimationClip player, and official UI sound effects."
+    },
+    {
       "name": "dsh-theme-endfield-rahemoth",
       "repo": "rahemoth/dsh-theme-endfield",
       "official": false,
@@ -9812,6 +10465,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.2.0-rc.2",
       "description": "Arknights: Endfield-style theme for DeepSeek Harness web: fluorescent-yellow sidebar, contour artwork and light/dark palettes. Unofficial fan work.",
       "preview": "https://raw.githubusercontent.com/Xiaoli-Asuna/dsh-theme-endfield-style/HEAD/assets/screenshot-dark.png"
+    },
+    {
+      "name": "dsh-theme-endfield-zjdragon",
+      "repo": "ZJ-Dragon/dsh-theme-endfield",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DeepSeek Harness web theme: the industrial editorial look of the Arknights: Endfield official site — cream paper, ink text, signal-yellow accents, zero radius. Settings persist through the DSH volatile Config + configForms transport (0.2.0-rc.2 and 0.1.7+), with a ctx.settingsScope fallback for older hosts."
     },
     {
       "name": "DSH-Theme-Engine",
@@ -9943,6 +10609,32 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "崩坏：星穹铁道 · 流萤主题 —— 立绘壁纸背景 + 萤火绿霓虹配色 + 开屏变身动画"
+    },
+    {
+      "name": "dsh-theme-four-gentlemen",
+      "repo": "lixinyue1218/dsh-theme-four-gentlemen",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Chinese four-gentlemen (梅兰竹菊) themes for DeepSeek Harness Desktop: four palettes, paper texture, background art, per-role fonts, lunar colophon and spare seal."
+    },
+    {
+      "name": "dsh-theme-four-seasons",
+      "repo": "mxl447676280/dsh-theme-four-seasons",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "四季环境特效与季节性背景：春樱、夏萤、秋枫、冬雪。背景通过官方 theme token 体系生效，覆盖页面、卡片、对话气泡与输入框，不改布局。"
     },
     {
       "name": "dsh-theme-frost",
@@ -10279,12 +10971,25 @@ window.__THEMES__ = {
       "kind": "skin",
       "category": "tokens",
       "status": "verified",
-      "evidence": "docs/palettes.json#--dsw-tokens",
+      "evidence": "client.js#--dsw-tokens",
       "added": "2026-11-02",
-      "lastVerified": "2026-11-02",
-      "verifiedAgainst": "0.2.1-rc.5",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
       "description": "Leshan: three photograph skins for the DeepSeek Harness Web GUI — River Night, Lingyun Dusk and Emei Mist. Each photograph is the page, one token engine derives the other 119 shell tokens, light and dark, switched in-app.",
       "preview": "https://raw.githubusercontent.com/John-20260101/dsh-theme-leshan/HEAD/assets/screenshots/00-leshan-2400x1350.jpg"
+    },
+    {
+      "name": "dsh-theme-levitate",
+      "repo": "Hy-ou/dsh-theme-levitate",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "LEVITATE 深空呼吸毛玻璃主题插件 for DeepSeek Harness (DSH): drifting halftone particles, frosted-glass chrome and a live tuner panel."
     },
     {
       "name": "dsh-theme-library",
@@ -10319,10 +11024,10 @@ window.__THEMES__ = {
       "kind": "skin",
       "category": "companion",
       "status": "verified",
-      "evidence": "examples/packs/mist/theme.css#--dsw-tokens",
+      "evidence": "liuguang/lib/client.js#--dsw-tokens",
       "added": "2026-10-26",
-      "lastVerified": "2026-10-26",
-      "verifiedAgainst": "0.2.1-rc.2",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
       "description": "Liuguang (琉光) — DeepSeek Harness skin with two switchable design languages: liquid glass and Soviet constructivism, plus a personalization panel, drop-in CSS skin packs and a whale-girl desktop pet.",
       "preview": "https://raw.githubusercontent.com/ShokouP/dsh-theme-liuguang/HEAD/screenshots/demo.gif"
     },
@@ -10390,6 +11095,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-01",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "Two-level theme manager for DeepSeek Harness Web: pick a culture/scene or a national flag first, then a style (40 built-in: China·Ink Wash, Japan·Ukiyo-e, Flags·USA, …). 两级主题管理器：先选文化/场景或国旗，再选风格（内置 40 套：中国·水墨、日本·浮世绘、国旗·美国…）。"
+    },
+    {
+      "name": "dsh-theme-march7",
+      "repo": "wanxi123w/dsh-theme-march7",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "lib/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "三月七与长夜月的 DSH 昼夜主题"
     },
     {
       "name": "dsh-theme-matcha-dark-sea",
@@ -10648,6 +11366,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/2754LM/dsh-theme-newsprint/HEAD/assets/preview-light.png"
     },
     {
+      "name": "dsh-theme-nier",
+      "repo": "tinb/dsh-theme-nier",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "A NieR:Automata menu-inspired theme for the DeepSeek Harness Web client."
+    },
+    {
       "name": "dsh-theme-nier-automata",
       "repo": "marcemira/dsh-theme-nier-automata",
       "official": false,
@@ -10878,6 +11609,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/ash-qw/dsh-theme-prts/HEAD/tests/e2e/screenshots/prts-dark-1440.png"
     },
     {
+      "name": "dsh-theme-qanta-hud",
+      "repo": "JesBrian/dsh-theme-qanta-hud",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Qan[T]-style HUD boot animation, cockpit wallpaper with ambient light effect and sky-blue palette for DeepSeek Harness."
+    },
+    {
       "name": "dsh-theme-qianfu",
       "repo": "zshao56/dsh-theme-qianfu",
       "official": false,
@@ -10998,6 +11742,32 @@ window.__THEMES__ = {
       "description": "Immersive weather ambience for the DeepSeek Harness Web GUI: physical rain with splashes, snow crystals with habits, a hearth, procedural snow wind and recorded rain/fire. 沉浸式天气主题：物理化的雨与水花、带晶型的雪、炉火、真实录音与程序化风声。"
     },
     {
+      "name": "dsh-theme-siji",
+      "repo": "chnanxu/dsh-theme-siji",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "四时 Siji：DeepSeek Harness Web 四季主题，提供自动换季、明暗配色、WebGPU 天气与磨砂玻璃输入框。"
+    },
+    {
+      "name": "dsh-theme-Simpleline",
+      "repo": "liuziddd/dsh-theme-Simpleline",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DeepSeek Harness web theme: an industrial editorial look — cream paper, ink text, signal-yellow accents, zero radius, contour background and watermark, plus a compact account balance, today's usage and peak/off-peak capsule."
+    },
+    {
       "name": "dsh-theme-skins",
       "repo": "123WE-glitch/dsh-theme-skins",
       "official": false,
@@ -11009,6 +11779,32 @@ window.__THEMES__ = {
       "lastVerified": "2026-10-26",
       "verifiedAgainst": "0.2.1-rc.2",
       "description": "Four curated color skins for the DeepSeek Harness Web UI — Aurora, Night Flight, Nordfjord and Sakura — switchable in Settings › General."
+    },
+    {
+      "name": "dsh-theme-soft",
+      "repo": "trhieu6179/dsh-theme-soft",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Light and dark theme for DeepSeek Harness with an accent colour picker (rose, blue, green, orange, purple, neutral), a Vietnamese/English/Simplified Chinese interface language synced with the DSH locale service, and a Claude-style Environment sidebar column in the native right sidebar: workspace/branch…"
+    },
+    {
+      "name": "dsh-theme-softlight",
+      "repo": "Raynon/dsh-theme-softlight",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "柔光降白：在「设置 → 通用」加一行档位控件，把 DSH 深色界面的正文主色按档压暗（默认 中 #cfd3d6 12.11:1，可回到出厂）；只动 label-primary，偏好存 localStorage"
     },
     {
       "name": "dsh-theme-solvashq",
@@ -11035,6 +11831,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-29",
       "verifiedAgainst": "0.1.7-rc.2",
       "description": "宋律 Songgrid —— 宋代美学 × 瑞士国际主义设计语言的 DeepSeek Harness Web 主题：宣纸/夜墨双变体、汝窑天青功能色、青绿山水背景。Not affiliated with DeepSeek."
+    },
+    {
+      "name": "dsh-theme-sparkle-sparxie",
+      "repo": "wanxi123w/dsh-theme-sparkle-sparxie",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "lib/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "假面放送室 · 火花与花火的 DSH 昼夜直播间"
     },
     {
       "name": "dsh-theme-spectrum",
@@ -11280,12 +12089,12 @@ window.__THEMES__ = {
       "official": false,
       "kind": "skin",
       "category": "tokens",
-      "status": "verified",
-      "evidence": "client.js#--dsw-tokens",
+      "status": "broken",
       "added": "2026-09-02",
       "lastVerified": "2026-09-02",
       "verifiedAgainst": "0.1.1-rc.2",
-      "description": "Taojian (陶笺) — Claude-inspired DSH theme: warm paper #F5F3EE, clay accent #DA7756, Noto Serif SC."
+      "description": "Taojian (陶笺) — Claude-inspired DSH theme: warm paper #F5F3EE, clay accent #DA7756, Noto Serif SC.",
+      "notes": "repository returns 404 as of 2026-12-08"
     },
     {
       "name": "dsh-theme-tarkov",
@@ -11355,6 +12164,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.2.1-rc.2",
       "description": "Tide & Timber (潮汐木色) — a coastal light/dark theme for the DeepSeek Harness Web GUI, built on the official ThemeRuntime alias-token layer.",
       "preview": "https://raw.githubusercontent.com/zys2026/dsh-theme-tide/HEAD/previews/dark.png"
+    },
+    {
+      "name": "dsh-theme-toggle",
+      "repo": "DemonIOI/dsh-theme-toggle",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Adds a compact light, dark, and system appearance switcher to the top of the sidebar account menu in DeepSeek Harness."
     },
     {
       "name": "dsh-theme-triptych",
@@ -12089,6 +12911,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/yunmin311/dsh-universal-palette/HEAD/docs/assets/readme/hero.png"
     },
     {
+      "name": "dsh-universal-skin",
+      "repo": "eric05041227-design/dsh-universal-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "src/万能皮肤-universal-skin.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "A universal skin plugin for DeepSeek Harness: 16 themes (incl. cartoon/pixel/sketch/gouache kid styles), HD wallpaper upload, transparency & core parameter tuning, one-click random skin."
+    },
+    {
       "name": "dsh-unknown-theme",
       "repo": "ycqaq233/dsh-unknown-theme",
       "official": false,
@@ -12561,6 +13396,19 @@ window.__THEMES__ = {
       "description": "Monorepo for dsh-wallpaper-engine: the installable DSH plugin and the DSH Windows desktop shell"
     },
     {
+      "name": "dsh-wallpaper-engine-yangyang",
+      "repo": "yangyangxia2-lab/dsh-wallpaper-engine",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Play local Wallpaper Engine wallpapers behind DeepSeek Harness."
+    },
+    {
       "name": "dsh-wallpaper-fish",
       "repo": "matsuriy/dsh-wallpaper-fish",
       "official": false,
@@ -12911,6 +13759,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-11-16",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "A local-first wallpaper studio for DeepSeekHarness: dynamic background, independent startup wallpaper, local-folder and Wallpaper Engine imports."
+    },
+    {
+      "name": "dsh-wallpaper-studio-xiaojiuo",
+      "repo": "xiaojiuop/dsh-wallpaper-studio",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "lib/client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "动态壁纸 for DeepSeek Harness (DSH)：上传图片/视频做全屏壁纸，用进度条 + 输入框调背景效果与面板透明度。Dynamic wallpaper for the DSH Web GUI / DSH Desktop.",
+      "preview": "https://raw.githubusercontent.com/xiaojiuop/dsh-wallpaper-studio/HEAD/assets/screenshot-1.png"
     },
     {
       "name": "dsh-wallpaper-theme",
@@ -13592,6 +14454,19 @@ window.__THEMES__ = {
       "description": "DSH 一键换肤 · 13 illustrated themes with adaptive wallpapers for DeepSeek Harness"
     },
     {
+      "name": "dsh-workbuddy-sky-theme",
+      "repo": "adamcjm/dsh-workbuddy-sky-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "WorkBuddy-style theme for DeepSeek Harness: sky-blue light palette and deep-slate dark palette extracted from WorkBuddy 5.13.1."
+    },
+    {
       "name": "dsh-workbuddy-theme",
       "repo": "elegant01/dsh-workbuddy-theme",
       "official": false,
@@ -13677,6 +14552,19 @@ window.__THEMES__ = {
       "description": "夕小瑶 × dsh Web skin collection, installer, and community toolchain.",
       "notes": "Gallery: https://147228.github.io/dsh-xiaoyao-skins/",
       "preview": "https://raw.githubusercontent.com/147228/dsh-xiaoyao-skins/main/site/previews/black-whale.jpg"
+    },
+    {
+      "name": "dsh-y2k-themes",
+      "repo": "hellokaton/dsh-y2k-themes",
+      "official": false,
+      "kind": "skin",
+      "category": "companion",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Y2K retro 2006-2010 QQ / QZone / QQ Farm / QQ Pet full skin pack (9 themes, light & dark) for DeepSeek Harness (Desktop & Web)."
     },
     {
       "name": "dsh-yelan-skin",
@@ -14091,6 +14979,21 @@ window.__THEMES__ = {
       "previewCss": "https://raw.githubusercontent.com/Bonny0430/kaori-theme/main/kaori-kitten-v3.css"
     },
     {
+      "name": "langfont-client",
+      "repo": "eric05041227-design/langfont-client",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "langfont-client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "为 DeepSeek Harness 提供 8 种语言（中/英/德/法/西/俄/日/韩）切换与 6 套字体预设（系统/微软雅黑/思源黑体/宋体/等宽/圆体），非原生语言通过 DOM 文本节点翻译层实现界面本地化。",
+      "notes": "Language switcher with six font presets (it sets --dsw-font-family). Dynamic Cordis plugin: the repo has no package.json; its README loads it with cordis_define, not `dsh plugin add`.",
+      "install": "In a cordis-preset session: cordis_define with code.client = the body of langfont-client.js"
+    },
+    {
       "name": "lawson-fuji-skin",
       "repo": "kk0421/lawson-fuji-skin",
       "official": false,
@@ -14103,6 +15006,19 @@ window.__THEMES__ = {
       "verifiedAgainst": "0.2.1-rc.2",
       "description": "A Lawson-at-dusk Mount Fuji glass/material theme with nine finishes, edge and light effects, color/glass controls, quotes, weather, and a cinematic startup animation for DeepSeek Harness",
       "preview": "https://raw.githubusercontent.com/kk0421/lawson-fuji-skin/HEAD/docs/preview.jpg"
+    },
+    {
+      "name": "lime-signal-theme",
+      "repo": "7tkt9zvyv7-cyber/lime-signal-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "LIME SIGNAL · 荧光信号 — a purely visual industrial-neon theme for DeepSeek Harness: original graffiti, matched cobalt-on-obsidian / cobalt-on-paper appearances and a runtime DSH CSS-module adapter. It adds no functional controls."
     },
     {
       "name": "liquid-glass-skin",
@@ -14271,6 +15187,19 @@ window.__THEMES__ = {
       "preview": "https://raw.githubusercontent.com/NianwYue/native-glass-skin/HEAD/docs/preview-home.png"
     },
     {
+      "name": "niltavi-dsh-theme",
+      "repo": "niltavi/niltavi-dsh-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Niltavi UI colour theme for the DeepSeek Harness client."
+    },
+    {
       "name": "ocean-wave-theme",
       "repo": "johnsonspirit/ocean-wave-theme",
       "official": false,
@@ -14392,6 +15321,19 @@ window.__THEMES__ = {
       "description": "DeepSeek Harness Web 的宝可梦风像素皮肤：能力等级面板、推理档位补全、四色主题、像素字体、HP 段与 GBA 窗框。"
     },
     {
+      "name": "pixel-wallpaper",
+      "repo": "johnshere/pixel-wallpaper",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client/index.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "像素背景：在 DSH Web 整窗底层铺一层算法实时生成的灰白像素格背景。"
+    },
+    {
       "name": "Rhine-Lab-Codex-Theme",
       "repo": "Galaxy-2001/Rhine-Lab-Codex-Theme",
       "official": false,
@@ -14471,6 +15413,20 @@ window.__THEMES__ = {
       "lastVerified": "2026-08-18",
       "verifiedAgainst": "0.1.0-rc.6",
       "description": "Solarized and Selenized palettes registered into the theme runtime, with a Settings picker and code-block colors."
+    },
+    {
+      "name": "tavlo-plugins-paper-theme",
+      "repo": "Tavlo-dsh/tavlo-plugins-paper-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "DSH 的 iOS 圆角与纸面主题，支持任务看板单独切换",
+      "preview": "https://raw.githubusercontent.com/Tavlo-dsh/tavlo-plugins-paper-theme/HEAD/docs/screenshots/v0.1.2/08-tasks-default.png"
     },
     {
       "name": "theme-studio",
@@ -14719,6 +15675,19 @@ window.__THEMES__ = {
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "魈主题 TS 版：青玉配色 + 吉祥物 + 魈式语气（中/英模板 + 自定义提示词）+ 磨砂背景（dsh bundle 插件，pnpm 管理，TypeScript 构建；与 xiao-ui-theme 功能一致）"
+    },
+    {
+      "name": "xuanzhi-ink",
+      "repo": "shuchun315/xuanzhi-ink",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-19",
+      "lastVerified": "2026-12-19",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Xuan Paper Skin — warm rice-paper and ink theme for the DeepSeek Harness web client, with four textures, adjustable grain and colour depth."
     },
     {
       "name": "yuhao-pet",
