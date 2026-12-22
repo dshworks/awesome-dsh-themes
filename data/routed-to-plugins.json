@@ -1,7 +1,7 @@
 {
   "_comment": "Repos this registry opened and found to be plugins wearing a skin's name: launchers, palette boards, skin *authoring* tools. awesome-dsh-plugins reads this file as a discovery lane (source: routed-from-themes) and will not route them back here by name. A row here is also in rejected.json with the reason; this file is the forwarding address, that one is the verdict.",
   "updated": "2026-12-22",
-  "count": 7,
+  "count": 12,
   "repos": [
     {
       "repo": "zhangguiping-xydt/dsh-skin-studio",
@@ -49,6 +49,41 @@
       "repo": "chenlonghui1234/dsh-background-progress",
       "description": "Live task and background job progress strips for DeepSeek Harness",
       "stars": 1,
+      "routed": "2026-12-22",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "Wuqiu-Ying/dsh-wtskin-project",
+      "description": "War Thunder user-skin studio for DeepSeek Harness",
+      "stars": 2,
+      "routed": "2026-12-22",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "QXingYShu/dsh-mcskin-studio",
+      "description": "Draws and reviews Minecraft skins in DeepSeek Harness",
+      "stars": 0,
+      "routed": "2026-12-22",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "yang987654/dsh-wallpaper-curator",
+      "description": "Windows wallpaper rotation manager for DeepSeek Harness",
+      "stars": 0,
+      "routed": "2026-12-22",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "D0man-0/dsh-plugin-background-console",
+      "description": "One floating window per background job in DeepSeek Harness",
+      "stars": 0,
+      "routed": "2026-12-22",
+      "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
+    },
+    {
+      "repo": "OZONGO/dsh-background-compaction",
+      "description": "Background context compaction for DeepSeek Harness",
+      "stars": 0,
       "routed": "2026-12-22",
       "note": "a plugin, not a skin; belongs in awesome-dsh-plugins"
     }
