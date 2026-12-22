@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "rejected": [
     {
       "repo": "123twtd/dsh-skin-manager",
@@ -17,6 +17,11 @@
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
       "recheckAfter": "2027-01-22"
+    },
+    {
+      "repo": "chenlonghui1234/dsh-background-progress",
+      "reason": "a plugin, not a skin: progress strips for the current turn and background jobs above the composer. Its one --dsw-* declaration sets a stroke colour on its own strip; routed to awesome-dsh-plugins via data/routed-to-plugins.json",
+      "date": "2026-12-22"
     },
     {
       "repo": "chenyangcun/dsh-command-palette",
@@ -52,6 +57,12 @@
       "recheckAfter": "2027-01-22"
     },
     {
+      "repo": "hackerxun/dsh-five-star-red-skin",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.2-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
+    },
+    {
       "repo": "hanhan1137/theme-coach-dsh",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
@@ -62,6 +73,12 @@
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
       "recheckAfter": "2027-01-22"
+    },
+    {
+      "repo": "herlzimay-sudo/cute-wallpaper-engine",
+      "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
     },
     {
       "repo": "ISimon3/dsh-theme-skin",
@@ -80,6 +97,12 @@
       "reason": "dsh 0.2.2-rc.5 refuses to install it: package.json {\"engines.dsh\":\"0.1.7-rc.2 || 0.2.0-rc.2\"} exclude 0.2.2-rc.5 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-08",
       "recheckAfter": "2027-01-22"
+    },
+    {
+      "repo": "miku05231/dsh-skin-issue-assets",
+      "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
     },
     {
       "repo": "PixelGeek325/DSH-High-Contrast-Theme",
@@ -123,9 +146,9 @@
     },
     {
       "repo": "ssf13546/dsh-delta-theme",
-      "reason": "dsh 0.2.2-rc.1 refuses to install it: package.json {\"engines.dsh\":\"0.2.1-rc.5\"} exclude 0.2.2-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-11-07",
-      "recheckAfter": "2026-12-22"
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.1-rc.5\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
     },
     {
       "repo": "TimKingNF/dsh-dark-gril-theme",
@@ -151,6 +174,12 @@
       "recheckAfter": "2027-01-22"
     },
     {
+      "repo": "yinguobing/dsh-theme",
+      "reason": "restyles nothing on dsh 0.3.0-rc.4: every rule in lib/client.js that styles the page selects [class*='_markdown_'] or [class*='_bubble_'], the vite class names of 0.2.2-rc.5 (_markdown_13jw0_5); rc.4 writes G5Nw3G_markdown and ve6bba_bubble, so none of them match. It injects the ThemeRuntime and never calls it",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
+    },
+    {
       "repo": "yudaxia1/dsh-jellyfish-background",
       "reason": "dsh 0.3.0-rc.4 refuses to install it: plugins/jellyfish/package.json {\"engines.dsh\":\"0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
@@ -169,9 +198,9 @@
     {
       "repo": "zkb-1271/workbuddy-skin-dsh",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
-      "date": "2026-11-07",
-      "recheckAfter": "2026-12-22"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-02-05"
     }
   ],
-  "count": 30
+  "count": 35
 }
