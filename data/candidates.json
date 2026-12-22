@@ -232,16 +232,6 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
-      "repo": "D0man-0/dsh-plugin-background-console",
-      "sources": [
-        "routed-from-plugins"
-      ],
-      "stars": 0,
-      "description": "One floating window per background job in DeepSeek Harness, with the full streamed output and a remembered layout per chat.",
-      "discovered": "2026-12-22",
-      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
-    },
-    {
       "repo": "donwww/dsh-client-ui-skin-manager",
       "sources": [
         "github-topic"
@@ -720,16 +710,6 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
-      "repo": "OZONGO/dsh-background-compaction",
-      "sources": [
-        "routed-from-plugins"
-      ],
-      "stars": 0,
-      "description": "Background context compaction for DeepSeek Harness: summarize ahead of the threshold, swap in on the next turn.",
-      "discovered": "2026-11-02",
-      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
-    },
-    {
       "repo": "panan3562-svg/pangu-desktop-theme",
       "sources": [
         "github-topic"
@@ -758,16 +738,6 @@
       "description": "对话框背景：给 DeepSeek Harness 的对话列铺一张壁纸，支持遮罩、缩放取景、幻灯片与只看壁纸模式。",
       "discovered": "2026-12-08",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
-    },
-    {
-      "repo": "QXingYShu/dsh-mcskin-studio",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "DeepSeek Harness 插件：AI 绘制并审查 Minecraft 皮肤 —— 面板 + lint 质量评分 + 多视角多姿态渲染",
-      "discovered": "2026-10-05",
-      "note": "installs into dsh (plugin/dsh-mcskin-studio/package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
       "repo": "RadahnsHorse/dsh-p5-theme",
@@ -969,16 +939,6 @@
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
-      "repo": "Wuqiu-Ying/dsh-wtskin-project",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 2,
-      "description": "面向 DeepSeek Harness 的《战争雷霆》自定义涂装插件：四边形拾取器、声明式图层、支持 4K DDS 纹理与.blk 文件导出。本项目由DeepSeek在DSH上完成。War Thunder user-skin studio for DSH: quad picker, declarative layers, 4K DDS + .blk export.",
-      "discovered": "2026-10-26",
-      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
-    },
-    {
       "repo": "xiaoxiaohaigui/dsh-tui-theme",
       "sources": [
         "routed-from-plugins"
@@ -1006,16 +966,6 @@
       "stars": 0,
       "description": "DSH 官方小鲸鱼游动背景 + 侧栏显示开关：官方 logo 剪影单只大鲸鱼，沿 S 形曲线巡游、自动转向、尾鳍摆动、周期喷水花，浅色/深色主题自适应",
       "discovered": "2026-11-03",
-      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
-    },
-    {
-      "repo": "yang987654/dsh-wallpaper-curator",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Windows wallpaper rotation manager for DeepSeek Harness with local photo preparation, AI-assisted recommendations and reversible 30-minute desktop trials.",
-      "discovered": "2026-12-19",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {

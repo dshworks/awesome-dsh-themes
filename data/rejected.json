@@ -29,6 +29,11 @@
       "date": "2026-09-09"
     },
     {
+      "repo": "D0man-0/dsh-plugin-background-console",
+      "reason": "a plugin, not a skin: windows for background jobs; listed in awesome-dsh-plugins",
+      "date": "2026-12-22"
+    },
+    {
       "repo": "domitor-syh/dsh-ui-skin-switcher",
       "reason": "a model and reasoning-effort switcher: no sheet, no --dsw-* declaration, no ThemeRuntime; 'skin' is in the repo name only. Listed in awesome-dsh-plugins.",
       "date": "2026-09-02"
@@ -105,10 +110,20 @@
       "recheckAfter": "2027-02-05"
     },
     {
+      "repo": "OZONGO/dsh-background-compaction",
+      "reason": "a plugin, not a skin: context compaction that runs in the background; listed in awesome-dsh-plugins",
+      "date": "2026-12-22"
+    },
+    {
       "repo": "PixelGeek325/DSH-High-Contrast-Theme",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-08-19",
       "recheckAfter": "2026-10-03"
+    },
+    {
+      "repo": "QXingYShu/dsh-mcskin-studio",
+      "reason": "a plugin, not a skin: Minecraft player skins, not the dsh shell; listed in awesome-dsh-plugins",
+      "date": "2026-12-22"
     },
     {
       "repo": "qyjgg/dsh-plugin-skill-palette",
@@ -163,6 +178,11 @@
       "recheckAfter": "2026-10-02"
     },
     {
+      "repo": "Wuqiu-Ying/dsh-wtskin-project",
+      "reason": "a plugin, not a skin: War Thunder aircraft skins, not the dsh shell; listed in awesome-dsh-plugins",
+      "date": "2026-12-22"
+    },
+    {
       "repo": "wwxiaoqi/ui-theme-quota-show",
       "reason": "API balance card in the sidebar; ui-theme-* naming, not a skin",
       "date": "2026-08-15"
@@ -172,6 +192,11 @@
       "reason": "dsh 0.2.2-rc.5 refuses to install it: dsh-whale-mist/package.json peerDependencies {\"@deepseek-ai/dsh-client-ui-conversation\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\",\"@deepseek-ai/dsh-client-ui-layout\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\",\"@deepseek-ai/dsh-client-ui-primitives\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\",\"@deepseek-ai/dsh-client-ui-sidebar\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\",\"@deepseek-ai/dsh-client-ui-settings-general\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\",\"@deepseek-ai/dsh-client-ui-theme\":\"0.1.0-rc.6 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.5-rc.1 || 0.2.0-rc.2\"} exclude 0.2.2-rc.5 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-08",
       "recheckAfter": "2027-01-22"
+    },
+    {
+      "repo": "yang987654/dsh-wallpaper-curator",
+      "reason": "a plugin, not a skin: rotates the Windows desktop wallpaper, not the dsh background; listed in awesome-dsh-plugins",
+      "date": "2026-12-22"
     },
     {
       "repo": "yinguobing/dsh-theme",
