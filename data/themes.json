@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "themes": [
     {
       "name": "ai-wallpaper-bridge",
@@ -861,6 +861,20 @@
       "lastVerified": "2026-12-08",
       "verifiedAgainst": "0.2.2-rc.5",
       "description": "Aemeath (Wuthering Waves) terminal theme for DSH: pixel window frame, holographic portrait card, 4K splash, starlight backdrop and a pink/cyan UI skin."
+    },
+    {
+      "name": "DSH aihong",
+      "repo": "AiNaer/dsh-aihong-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "packages/mansui/src/stage.css#--dsw-tokens",
+      "added": "2026-12-25",
+      "lastVerified": "2026-12-25",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "description": "Three illustrated Chinese themes for DeepSeek Harness Desktop and Web. Switch in Settings, follow the light or dark appearance, and retain preferences per scene.",
+      "preview": "https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp"
     },
     {
       "name": "dsh-air-glass-theme",
