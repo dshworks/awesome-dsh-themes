@@ -8,7 +8,7 @@
   <img src="docs/assets/banner.svg" alt="A whale diving through a bioluminescent sea of dsh themes" width="800">
 </p>
 
-A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1189 entries, 36 with live in-browser previews, 1143 verified against a dsh release.
+A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1190 entries, 36 with live in-browser previews, 1144 verified against a dsh release.
 
 **[Open the live gallery](https://dsh.works/awesome-dsh-themes/)** — wild whales, token seas, and a little ❤️. Welcome.
 
@@ -506,6 +506,20 @@ dsh plugin --profile web add github:ahren112/ds-image-skin
 ```
 
 **Repo:** [ahren112/ds-image-skin](https://github.com/ahren112/ds-image-skin) · **License:** MIT · **dsh:** 0.1.0-rc.6
+
+### [DSH aihong](https://github.com/AiNaer/dsh-aihong-skin)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+aihong&scheme=dark"><img src="https://raw.githubusercontent.com/AiNaer/dsh-aihong-skin/main/screenshots/linpianpian-light.webp" width="360" alt="DSH aihong preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=DSH+aihong&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Three illustrated Chinese themes for DeepSeek Harness Desktop and Web. Switch in Settings, follow the light or dark appearance, and retain preferences per scene.
+
+```sh
+dsh plugin --profile web add github:AiNaer/dsh-aihong-skin
+```
+
+**Repo:** [AiNaer/dsh-aihong-skin](https://github.com/AiNaer/dsh-aihong-skin) · **dsh:** 0.3.0-rc.4 · **Proof:** [packages/mansui/src/stage.css#--dsw-tokens](https://github.com/AiNaer/dsh-aihong-skin/blob/HEAD/packages/mansui/src/stage.css)
 
 ### [dsh-550c-skin](https://github.com/yannicksong0106/dsh-550c-skin)
 

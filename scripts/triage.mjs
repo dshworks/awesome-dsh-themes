@@ -284,8 +284,13 @@ const addDays = (iso, n) => new Date(Date.parse(iso) + n * 86400000).toISOString
 // --- fetchers ---------------------------------------------------------------
 
 // Files come off raw.githubusercontent, which costs no GitHub API budget.
+// "Not there" and "could not read it" both return null, and only the first is
+// evidence. A repo with an unread file is recorded here, and nothing that rests
+// on an absence is written for it. The plugins prover learned this on
+// 2026-12-25, when a 503 moved a listed row to a sibling directory.
+const unread = new Set();
 async function raw(repo, path) {
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 5; attempt++) {
     try {
       const res = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/${path}`, {
         headers: { "user-agent": "awesome-dsh-themes-triage" },
@@ -298,6 +303,7 @@ async function raw(repo, path) {
       return text.length > 300000 ? text.slice(0, 300000) : text;
     } catch { await sleep(800 * (attempt + 1)); }
   }
+  unread.add(repo.toLowerCase());
   return null;
 }
 
@@ -830,9 +836,16 @@ if (PROVE) {
   }
 
   const byName = new Map(results.map((r) => [r.entry.name, r]));
+  let leftAsIs = 0;
   for (const t of registry.themes) {
     const r = byName.get(t.name);
     if (!r) continue;
+    // Another file may prove a different theme than the one that went unread,
+    // so a changed receipt waits as well as a lost one.
+    if (unread.has(t.repo.toLowerCase()) && (r.verdict !== "accept" || r.evidence !== t.evidence)) {
+      leftAsIs += 1;
+      continue;
+    }
     if (r.verdict === "accept") {
       t.evidence = r.evidence;
       t.status = "verified";
@@ -849,6 +862,8 @@ if (PROVE) {
       t.status = "unverified";
     }
   }
+
+  if (leftAsIs) console.error(`triage: ${leftAsIs} row(s) left as they were: GitHub would not serve a file they rest on; prove them again`);
 
   if (REPORT) {
     writeFileSync(REPORT, `${JSON.stringify(results.map((r) => ({
@@ -878,6 +893,10 @@ for (const [i, c] of pending.entries()) {
   if (i && i % 25 === 0) console.error(`triage: decide ${i}/${pending.length} (api ${apiCalls})`);
   const d = await decide(c.repo, `${c.description ?? ""}`);
   trace.push(d);
+  if (unread.has(c.repo.toLowerCase())) {
+    held.push({ ...c, note: "GitHub would not serve one of its files; the next pass decides" });
+    continue;
+  }
 
   // A real skin that dsh at DSH_VERSION would refuse to install is not
   // listable against DSH_VERSION. It is a fact about one range, so it gets a

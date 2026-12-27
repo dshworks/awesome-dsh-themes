@@ -1,16 +1,10 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "rejected": [
     {
       "repo": "123twtd/dsh-skin-manager",
       "reason": "a skin *manager*, not a skin — it ships no stylesheet of its own; belongs in awesome-dsh-plugins — routed there via data/routed-to-plugins.json",
       "date": "2026-09-09"
-    },
-    {
-      "repo": "AiNaer/dsh-aihong-skin",
-      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.2-rc.5 || 0.3.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-19",
-      "recheckAfter": "2027-02-02"
     },
     {
       "repo": "bigm4ngo/dsh-skins",
@@ -227,5 +221,5 @@
       "recheckAfter": "2027-02-05"
     }
   ],
-  "count": 35
+  "count": 39
 }
