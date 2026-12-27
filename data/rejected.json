@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "rejected": [
     {
       "repo": "123twtd/dsh-skin-manager",
@@ -13,6 +13,12 @@
       "recheckAfter": "2027-01-22"
     },
     {
+      "repo": "Chenhongbo01/dsh-chatgpt-theme",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.4\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
+    },
+    {
       "repo": "chenlonghui1234/dsh-background-progress",
       "reason": "a plugin, not a skin: progress strips for the current turn and background jobs above the composer. Its one --dsw-* declaration sets a stroke colour on its own strip; routed to awesome-dsh-plugins via data/routed-to-plugins.json",
       "date": "2026-12-22"
@@ -21,6 +27,12 @@
       "repo": "chenyangcun/dsh-command-palette",
       "reason": "a plugin, not a skin; belongs in awesome-dsh-plugins — routed there via data/routed-to-plugins.json",
       "date": "2026-09-09"
+    },
+    {
+      "repo": "cssop/dsh-theme-lumen",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.4\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
     },
     {
       "repo": "D0man-0/dsh-plugin-background-console",
@@ -62,6 +74,12 @@
       "recheckAfter": "2027-02-05"
     },
     {
+      "repo": "hamfreebird/dsh-columbina-theme",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.5\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
+    },
+    {
       "repo": "hanhan1137/theme-coach-dsh",
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
@@ -72,6 +90,12 @@
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-08",
       "recheckAfter": "2027-01-22"
+    },
+    {
+      "repo": "HDZM1949/wallpaper-engine-ohos",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.2.3-alpha.3\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
     },
     {
       "repo": "herlzimay-sudo/cute-wallpaper-engine",
@@ -86,10 +110,22 @@
       "recheckAfter": "2026-11-13"
     },
     {
+      "repo": "kendylster-git/dsh-deepseek-themes",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\">=0.3.0-rc.5 <0.4.0-0\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
+    },
+    {
       "repo": "late-autumn-gif/dsh-wallpaper-bridge",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-19",
       "recheckAfter": "2027-02-02"
+    },
+    {
+      "repo": "Lin-Liszt/dsh-lucia-theme",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\">=0.2.2-rc.1 <0.3.0\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
     },
     {
       "repo": "lucky01222/dsh-workbench-theme",
@@ -172,6 +208,12 @@
       "recheckAfter": "2026-10-02"
     },
     {
+      "repo": "VaillerTeeter/dsh-wallpaper-sync",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.4\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
+    },
+    {
       "repo": "Wuqiu-Ying/dsh-wtskin-project",
       "reason": "a plugin, not a skin: War Thunder aircraft skins, not the dsh shell; listed in awesome-dsh-plugins",
       "date": "2026-12-22"
@@ -191,6 +233,12 @@
       "repo": "yang987654/dsh-wallpaper-curator",
       "reason": "a plugin, not a skin: rotates the Windows desktop wallpaper, not the dsh background; listed in awesome-dsh-plugins",
       "date": "2026-12-22"
+    },
+    {
+      "repo": "yegh2/dsh-wallpaper-gallery",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.5\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
     },
     {
       "repo": "yinguobing/dsh-theme",
@@ -219,7 +267,13 @@
       "reason": "no restyle path proven: no ThemeRuntime dependency, no dsh manifest, no --dsw-* override in any sheet",
       "date": "2026-12-22",
       "recheckAfter": "2027-02-05"
+    },
+    {
+      "repo": "zt130035-lang/dsh-quartz-win11",
+      "reason": "dsh 0.4.0-rc.1 refuses to install it: package.json {\"engines.dsh\":\"^0.3.0-rc.1\"} exclude 0.4.0-rc.1 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-27",
+      "recheckAfter": "2027-02-10"
     }
   ],
-  "count": 39
+  "count": 48
 }

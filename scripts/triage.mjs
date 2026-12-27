@@ -255,7 +255,19 @@ const TOKEN = process.env.GITHUB_TOKEN ?? "";
 // start at a 0.3.0 prerelease now pass. Of the 12-19 queue's 167 readable
 // manifests, 28 pass that rc.5 refused and 19 fail that rc.5 admitted. Rows
 // already listed keep their stamp, as with every bump.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.3.0-rc.4";
+//
+// 2026-12-27: re-read at 0.4.0-rc.1 (published 2026-12-26T16:31Z, npm `latest`
+// since 2026-12-27, tag dsh-v0.4.0-rc.1 a27af8b272) against 0.3.0-rc.4, an
+// ancestor. Token lane: the same 453 `--dsw-*` tokens, no declaration changed.
+// One seam moved outside it: content inside the Chat transcript no longer
+// inherits `--dsh-chat-content-width` and `--dsh-composer-card-max-width`
+// (upgrade guide v0.4.0-alpha.2/transcript-width-variables). ThemeRuntime lane:
+// still `export class ThemeRuntime` with `register` and `overrideTokens`.
+// Install lane: plugin-compatibility.ts, bundle-platform.ts and
+// package-manifest types.ts are byte-identical, so peerRefusal() and
+// platformRefusal() stand. The hash lane was not re-measured. Rows already
+// listed keep their stamp, as with every bump.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.4.0-rc.1";
 
 const argv = process.argv.slice(2);
 const has = (f) => argv.includes(f);

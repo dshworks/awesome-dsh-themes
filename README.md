@@ -8,7 +8,7 @@
   <img src="docs/assets/banner.svg" alt="A whale diving through a bioluminescent sea of dsh themes" width="800">
 </p>
 
-A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1190 entries, 36 with live in-browser previews, 1144 verified against a dsh release.
+A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1207 entries, 36 with live in-browser previews, 1161 verified against a dsh release.
 
 **[Open the live gallery](https://dsh.works/awesome-dsh-themes/)** — wild whales, token seas, and a little ❤️. Welcome.
 
@@ -914,6 +914,20 @@ dsh plugin --profile web add github:zanechen6/dsh-assistant-skin
 ```
 
 **Repo:** [zanechen6/dsh-assistant-skin](https://github.com/zanechen6/dsh-assistant-skin) · **dsh:** 0.1.7-rc.2 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/zanechen6/dsh-assistant-skin/blob/HEAD/package.json)
+
+### [dsh-astra-theme-pack](https://github.com/camik86/dsh-astra-theme-pack)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-astra-theme-pack&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-astra-theme-pack preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-astra-theme-pack&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+十套 DSH Web 配色皮肤（四套带壁纸、六套纯配色，均含明暗配色），可在配套的 dsh-astra-workbench 工作台中切换并开关缓慢漂移的氛围光效，选择会记住。
+
+```sh
+dsh plugin --profile web add github:camik86/dsh-astra-theme-pack
+```
+
+**Repo:** [camik86/dsh-astra-theme-pack](https://github.com/camik86/dsh-astra-theme-pack) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/camik86/dsh-astra-theme-pack/blob/HEAD/package.json)
 
 ### [dsh-asuka-school-theme](https://github.com/Yyyyyylor/dsh-asuka-school-theme)
 
@@ -2156,6 +2170,20 @@ dsh plugin --profile web add github:ai-written/dsh-custom-background
 ```
 
 **Repo:** [ai-written/dsh-custom-background](https://github.com/ai-written/dsh-custom-background) · **dsh:** 0.2.2-rc.1 · **Proof:** [lib/index.js#--dsw-tokens](https://github.com/ai-written/dsh-custom-background/blob/HEAD/lib/index.js)
+
+### [dsh-custom-background-m0n6767](https://github.com/m0n6767/dsh-custom-background)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-custom-background-m0n6767&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-custom-background-m0n6767 preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-custom-background-m0n6767&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+用本地图片做 DeepSeek Harness 界面背景，可按区域选择毛玻璃；没有毛玻璃的对话区、右侧栏和左下角账号文字会自动根据背景图明暗选浅色或深色字，也可手动指定。右侧栏整块文字（包括代码高亮和嵌套卡片里的字）统一跟随这个字色，里面的卡片/标签底板反向变成深/浅玻璃；左侧栏保持主题的浅色玻璃和深色字。present 交付文件卡片也跟随“发出的消息”范围套毛玻璃；新增半透明黑白文字描边，只作用于对话区里助手的回复、左侧栏文字和右侧栏文字，背景图开启时生效。代码块、标签页、按钮、卡片等自带底色的组件自动保持主题色；内联代码标签和右侧栏开始页的文件/终端入口卡片也做成毛玻璃。
+
+```sh
+dsh plugin --profile web add github:m0n6767/dsh-custom-background
+```
+
+**Repo:** [m0n6767/dsh-custom-background](https://github.com/m0n6767/dsh-custom-background) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/m0n6767/dsh-custom-background/blob/HEAD/package.json)
 
 ### [dsh-custom-theme](https://github.com/Sparrived/dsh-custom-theme)
 
@@ -3967,6 +3995,34 @@ dsh plugin --profile web add github:yidao2000/dsh-local-background
 
 **Repo:** [yidao2000/dsh-local-background](https://github.com/yidao2000/dsh-local-background) · **dsh:** 0.2.1-rc.5 · **Proof:** [client.js#--dsw-tokens](https://github.com/yidao2000/dsh-local-background/blob/HEAD/client.js)
 
+### [dsh-local-wallpaper](https://github.com/mingxiaren/dsh-local-wallpaper)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-local-wallpaper&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-local-wallpaper preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-local-wallpaper&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Use a local image, GIF, or local video as the DeepSeek Harness wallpaper.
+
+```sh
+dsh plugin --profile web add github:mingxiaren/dsh-local-wallpaper
+```
+
+**Repo:** [mingxiaren/dsh-local-wallpaper](https://github.com/mingxiaren/dsh-local-wallpaper) · **dsh:** 0.4.0-rc.1 · **Proof:** [client.js#--dsw-tokens](https://github.com/mingxiaren/dsh-local-wallpaper/blob/HEAD/client.js)
+
+### [dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-lucid-studio&scheme=dark"><img src="https://raw.githubusercontent.com/ME262SSER/dsh-lucid-studio/HEAD/docs/assets/preview-demo.webp" width="360" alt="dsh-lucid-studio preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-lucid-studio&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Minimalist dynamic video & image wallpaper theme plugin for DeepSeek Harness Desktop with Liquid Glass SVG refraction, context/speed/balance dock, and 4-view Token & cost monitor dashboard.
+
+```sh
+dsh plugin --profile web add github:ME262SSER/dsh-lucid-studio
+```
+
+**Repo:** [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) · **dsh:** 0.4.0-rc.1 · **Proof:** [lib/client.js#--dsw-tokens](https://github.com/ME262SSER/dsh-lucid-studio/blob/HEAD/lib/client.js)
+
 ### [dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-lumatide&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-lumatide preview"></a>
@@ -4022,6 +4078,20 @@ dsh plugin --profile web add github:dataizu/dsh-whale-aqua-theme
 ```
 
 **Repo:** [dataizu/dsh-whale-aqua-theme](https://github.com/dataizu/dsh-whale-aqua-theme) · **License:** MIT · **dsh:** 0.1.0-rc.6 · **Proof:** [dsh-vision/package.json#dsh.client](https://github.com/dataizu/dsh-whale-aqua-theme/blob/HEAD/dsh-vision/package.json)
+
+### [dsh-macos27-theme](https://github.com/wish00520-alt/dsh-macos27-theme)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-macos27-theme&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-macos27-theme preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-macos27-theme&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+macOS 27 Liquid Glass visual theme for DeepSeek Harness
+
+```sh
+dsh plugin --profile web add github:wish00520-alt/dsh-macos27-theme
+```
+
+**Repo:** [wish00520-alt/dsh-macos27-theme](https://github.com/wish00520-alt/dsh-macos27-theme) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/wish00520-alt/dsh-macos27-theme/blob/HEAD/package.json)
 
 ### [dsh-mamba-theme](https://github.com/wangq32801-dev/dsh-mamba-theme)
 
@@ -4549,6 +4619,20 @@ dsh plugin --profile web add github:Asukahimi/dsh-nier-theme
 
 *As of 2026-12-19 the client entry its package.json exports (lib/client.js) is not in git, and there is no npm package or GitHub release.*
 
+### [dsh-night-city-theme](https://github.com/nite-swim/dsh-night-city-theme)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-night-city-theme&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-night-city-theme preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-night-city-theme&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+A cyberpunk terminal theme for DSH with twelve faction palettes, a breach-style startup, live session status, faction badge and slogans, and a palette-cycle shortcut.
+
+```sh
+dsh plugin --profile web add github:nite-swim/dsh-night-city-theme
+```
+
+**Repo:** [nite-swim/dsh-night-city-theme](https://github.com/nite-swim/dsh-night-city-theme) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/nite-swim/dsh-night-city-theme/blob/HEAD/package.json)
+
 ### [dsh-nightcord-skin](https://github.com/zhaofish3-hash/dsh-nightcord-skin/tree/HEAD/plugin)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-nightcord-skin&scheme=dark"><img src="https://raw.githubusercontent.com/zhaofish3-hash/dsh-nightcord-skin/HEAD/skin/preview/dark-long.jpg" width="360" alt="dsh-nightcord-skin preview"></a>
@@ -4674,6 +4758,20 @@ dsh plugin --profile web add github:Cherryxxh/DSH-One-Dark-Pro-Theme
 ```
 
 **Repo:** [Cherryxxh/DSH-One-Dark-Pro-Theme](https://github.com/Cherryxxh/DSH-One-Dark-Pro-Theme) · **dsh:** 0.2.1-rc.2 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/Cherryxxh/DSH-One-Dark-Pro-Theme/blob/HEAD/package.json)
+
+### [dsh-openchamber-plugins](https://github.com/sogeisetsu/dsh-openchamber-plugins/tree/HEAD/plugins/dsh-style-switcher)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-openchamber-plugins&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-openchamber-plugins preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-openchamber-plugins&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+DeepSeek Harness plugins that port useful OpenChamber features
+
+```sh
+dsh plugin --profile web add github:sogeisetsu/dsh-openchamber-plugins
+```
+
+**Repo:** [sogeisetsu/dsh-openchamber-plugins](https://github.com/sogeisetsu/dsh-openchamber-plugins/tree/HEAD/plugins/dsh-style-switcher) · **dsh:** 0.4.0-rc.1 · **Proof:** [plugins/dsh-style-switcher/package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/sogeisetsu/dsh-openchamber-plugins/blob/HEAD/plugins/dsh-style-switcher/package.json)
 
 ### [dsh-outdoor-theme](https://github.com/Estellalee/dsh-outdoor-theme)
 
@@ -6062,6 +6160,20 @@ dsh plugin --profile web add github:Chenjiangwen/dsh-skin-equation-sea
 ```
 
 **Repo:** [Chenjiangwen/dsh-skin-equation-sea](https://github.com/Chenjiangwen/dsh-skin-equation-sea) · **dsh:** 0.2.1-rc.5 · **Proof:** [skin.css#--dsw-tokens](https://github.com/Chenjiangwen/dsh-skin-equation-sea/blob/HEAD/skin.css)
+
+### [dsh-skin-equinox-astrolabe](https://github.com/changfanovo/dsh-skin-equinox-astrolabe)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-skin-equinox-astrolabe&scheme=dark"><img src="https://raw.githubusercontent.com/changfanovo/dsh-skin-equinox-astrolabe/HEAD/preview/dark-home.jpg" width="360" alt="dsh-skin-equinox-astrolabe preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-skin-equinox-astrolabe&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+昼夜星盘 · Equinox Astrolabe — 4K 日夜双生小鲸鱼天文星盘皮肤，含深海月潮/晨光棱镜双液态玻璃输入框、可拖动昼夜浮球与功能页独立模糊。
+
+```sh
+dsh plugin --profile web add github:changfanovo/dsh-skin-equinox-astrolabe
+```
+
+**Repo:** [changfanovo/dsh-skin-equinox-astrolabe](https://github.com/changfanovo/dsh-skin-equinox-astrolabe) · **dsh:** 0.4.0-rc.1 · **Proof:** [lib/client.js#--dsw-tokens](https://github.com/changfanovo/dsh-skin-equinox-astrolabe/blob/HEAD/lib/client.js)
 
 ### [dsh-skin-frankfur](https://github.com/frankfurtlin/dsh-skin)
 
@@ -7509,6 +7621,20 @@ dsh plugin --profile web add github:Linxi-1105/dsh-theme-cyrene
 
 **Repo:** [Linxi-1105/dsh-theme-cyrene](https://github.com/Linxi-1105/dsh-theme-cyrene) · **dsh:** 0.2.2-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/Linxi-1105/dsh-theme-cyrene/blob/HEAD/package.json)
 
+### [dsh-theme-cyrene-philiari](https://github.com/Philia-ripple/dsh-theme-cyrene)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-cyrene-philiari&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-cyrene-philiari preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-cyrene-philiari&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+「昔涟印象」主题包：为 DeepSeek Harness Web 界面提供月白 / 潮汐 / 夜阑三套配色、可选的开屏动画、侧栏品牌位、对话线稿水印和热切换面板。
+
+```sh
+dsh plugin --profile web add github:Philia-ripple/dsh-theme-cyrene
+```
+
+**Repo:** [Philia-ripple/dsh-theme-cyrene](https://github.com/Philia-ripple/dsh-theme-cyrene) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/Philia-ripple/dsh-theme-cyrene/blob/HEAD/package.json)
+
 ### [dsh-theme-darcula](https://github.com/MrXiaoM/dsh-theme-darcula)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-darcula&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-darcula preview"></a>
@@ -7788,6 +7914,20 @@ dsh plugin --profile web add github:j2st1n/dsh-theme-eyecare
 ```
 
 **Repo:** [j2st1n/dsh-theme-eyecare](https://github.com/j2st1n/dsh-theme-eyecare) · **dsh:** 0.2.1-rc.5 · **Proof:** [src/client.js#--dsw-tokens](https://github.com/j2st1n/dsh-theme-eyecare/blob/HEAD/src/client.js)
+
+### [dsh-theme-flandre](https://github.com/QIXIANG-258/dsh-theme-flandre)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-flandre&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-flandre preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-flandre&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+芙兰朵露 · 红魔馆个人主题插件（AGY 包围式内嵌圆角画布 × 首页人物壁纸与对话动态血月画廊 × 羊皮纸 Q 版双态伴读 × 哥特花纹与零空闲开销架构）
+
+```sh
+dsh plugin --profile web add github:QIXIANG-258/dsh-theme-flandre
+```
+
+**Repo:** [QIXIANG-258/dsh-theme-flandre](https://github.com/QIXIANG-258/dsh-theme-flandre) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/QIXIANG-258/dsh-theme-flandre/blob/HEAD/package.json)
 
 ### [dsh-theme-four-gentlemen](https://github.com/lixinyue1218/dsh-theme-four-gentlemen)
 
@@ -8561,6 +8701,20 @@ dsh plugin --profile web add github:Inh-ui/dsh-theme-obsidian
 
 **Repo:** [Inh-ui/dsh-theme-obsidian](https://github.com/Inh-ui/dsh-theme-obsidian) · **dsh:** 0.2.2-rc.1 · **Proof:** [package.json#peerDependencies.@deepseek-ai/dsh-client-ui-theme](https://github.com/Inh-ui/dsh-theme-obsidian/blob/HEAD/package.json)
 
+### [dsh-theme-obsidian-jiuxiaoy](https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-obsidian-jiuxiaoy&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-obsidian-jiuxiaoy preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-obsidian-jiuxiaoy&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+AnuPpuccin / Catppuccin colour theme for the DeepSeek Harness web UI, based on the local Obsidian vault's appearance.
+
+```sh
+dsh plugin --profile web add github:jiuxiaoyunwai1/dsh-theme-obsidian
+```
+
+**Repo:** [jiuxiaoyunwai1/dsh-theme-obsidian](https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian) · **dsh:** 0.4.0-rc.1 · **Proof:** [client.js#--dsw-tokens](https://github.com/jiuxiaoyunwai1/dsh-theme-obsidian/blob/HEAD/client.js)
+
 ### [dsh-theme-oghong](https://github.com/OGHong/dsh-theme)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-oghong&scheme=dark"><img src="https://raw.githubusercontent.com/OGHong/dsh-theme/HEAD/docs/hero-dark.png" width="360" alt="dsh-theme-oghong preview"></a>
@@ -8588,6 +8742,20 @@ dsh plugin --profile web add github:math-lrz/dsh-theme-pack
 ```
 
 **Repo:** [math-lrz/dsh-theme-pack](https://github.com/math-lrz/dsh-theme-pack) · **License:** MIT · **dsh:** 0.1.1-rc.2 · **Proof:** [lib/themes.json#--dsw-tokens](https://github.com/math-lrz/dsh-theme-pack/blob/HEAD/lib/themes.json)
+
+### [dsh-theme-pack-shawn010](https://github.com/shawn-0106t/dsh-theme-pack)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-pack-shawn010&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-pack-shawn010 preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-pack-shawn010&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Theme picker for DeepSeek Harness: Claude Code, Kimi app, GitHub and Quota Tray.
+
+```sh
+dsh plugin --profile web add github:shawn-0106t/dsh-theme-pack
+```
+
+**Repo:** [shawn-0106t/dsh-theme-pack](https://github.com/shawn-0106t/dsh-theme-pack) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/shawn-0106t/dsh-theme-pack/blob/HEAD/package.json)
 
 ### [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette)
 
@@ -8798,6 +8966,20 @@ dsh plugin --profile web add github:WuCheng-cn/dsh-theme-rhine-lab
 ```
 
 **Repo:** [WuCheng-cn/dsh-theme-rhine-lab](https://github.com/WuCheng-cn/dsh-theme-rhine-lab) · **dsh:** 0.2.2-rc.5 · **Proof:** [assets/theme.css#--dsw-tokens](https://github.com/WuCheng-cn/dsh-theme-rhine-lab/blob/HEAD/assets/theme.css)
+
+### [dsh-theme-ruruka](https://github.com/LumiACGN/dsh-theme-ruruka)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-ruruka&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-theme-ruruka preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-theme-ruruka&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Moria Ruruka (森亚露露卡) 4K-crisp colorful/pastel magical-girl manga theme plugin for DeepSeek Harness (DSH 0.2.2–0.4.x) with full DSH layout adaptation, ornate bow/wand/ice-cream chrome, and interactive composer/scene switchers.
+
+```sh
+dsh plugin --profile web add github:LumiACGN/dsh-theme-ruruka
+```
+
+**Repo:** [LumiACGN/dsh-theme-ruruka](https://github.com/LumiACGN/dsh-theme-ruruka) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/LumiACGN/dsh-theme-ruruka/blob/HEAD/package.json)
 
 ### [dsh-theme-sandrone](https://github.com/Touhouywn/dsh-theme-sandrone)
 
@@ -9881,6 +10063,20 @@ dsh plugin --profile web add github:1020252969/dsh-wallpaper
 
 **Repo:** [1020252969/dsh-wallpaper](https://github.com/1020252969/dsh-wallpaper) · **dsh:** 0.2.2-rc.1 · **Proof:** [lib/client.js#--dsw-tokens](https://github.com/1020252969/dsh-wallpaper/blob/HEAD/lib/client.js)
 
+### [dsh-wallpaper-adcdeff](https://github.com/adcdeff/dsh-wallpaper)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-wallpaper-adcdeff&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-wallpaper-adcdeff preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-wallpaper-adcdeff&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+把本机 Wallpaper Engine 已订阅并下载的壁纸用作 DeepSeek Harness 背景的只读插件。
+
+```sh
+dsh plugin --profile web add github:adcdeff/dsh-wallpaper
+```
+
+**Repo:** [adcdeff/dsh-wallpaper](https://github.com/adcdeff/dsh-wallpaper) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/adcdeff/dsh-wallpaper/blob/HEAD/package.json)
+
 ### [dsh-wallpaper-atlacher](https://github.com/AtlacherCoder/dsh-wallpaper/tree/HEAD/dsh-wallpaper)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-wallpaper-atlacher&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-wallpaper-atlacher preview"></a>
@@ -10749,6 +10945,20 @@ dsh plugin --profile web add github:lffrom0303/dsh-window98-theme
 
 **Repo:** [lffrom0303/dsh-window98-theme](https://github.com/lffrom0303/dsh-window98-theme) · **dsh:** 0.1.1-rc.2 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/lffrom0303/dsh-window98-theme/blob/HEAD/package.json)
 
+### [dsh-winter-night-theme](https://github.com/UglukFearless/dsh-winter-night-theme)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-winter-night-theme&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-winter-night-theme preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-winter-night-theme&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+A cozy New Year's Eve theme for DeepSeek Harness — with fairy lights, snow, and a snowman to bring some holiday spirit to your screen.
+
+```sh
+dsh plugin --profile web add github:UglukFearless/dsh-winter-night-theme
+```
+
+**Repo:** [UglukFearless/dsh-winter-night-theme](https://github.com/UglukFearless/dsh-winter-night-theme) · **dsh:** 0.4.0-rc.1 · **Proof:** [package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme](https://github.com/UglukFearless/dsh-winter-night-theme/blob/HEAD/package.json)
+
 ### [dsh-winterskin](https://github.com/hgp005/dsh-winterskin)
 
 <a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-winterskin&scheme=dark"><img src="docs/assets/whale-mark.svg" width="360" alt="dsh-winterskin preview"></a>
@@ -10890,6 +11100,20 @@ dsh plugin --profile web add github:SAHHakuryuu/dsh-zcode-skin
 ```
 
 **Repo:** [SAHHakuryuu/dsh-zcode-skin](https://github.com/SAHHakuryuu/dsh-zcode-skin) · **dsh:** 0.2.2-rc.1 · **Proof:** [client.js#--dsw-tokens](https://github.com/SAHHakuryuu/dsh-zcode-skin/blob/HEAD/client.js)
+
+### [dsh-zero-skin-dev](https://github.com/SorenLorn/dsh-zero-skin-dev)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-zero-skin-dev&scheme=dark"><img src="https://raw.githubusercontent.com/SorenLorn/dsh-zero-skin-dev/HEAD/assets/screenshot-1.jpg" width="360" alt="dsh-zero-skin-dev preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-zero-skin-dev&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+绫波丽主题 EVA 装甲 HUD 皮肤：整体视觉由 CSS 变量与伪元素实现，含背景插画与分层顺序入场动画，不创建 DOM 节点。
+
+```sh
+dsh plugin --profile web add github:SorenLorn/dsh-zero-skin-dev
+```
+
+**Repo:** [SorenLorn/dsh-zero-skin-dev](https://github.com/SorenLorn/dsh-zero-skin-dev) · **dsh:** 0.4.0-rc.1 · **Proof:** [skin.css#--dsw-tokens](https://github.com/SorenLorn/dsh-zero-skin-dev/blob/HEAD/skin.css)
 
 ### [dsh-zhongguo-themes](https://github.com/nevertoday/dsh-theme-plugin)
 
@@ -16290,6 +16514,20 @@ dsh plugin --profile web add github:hualidan42-beep/dsh-plugin-skin
 ```
 
 **Repo:** [hualidan42-beep/dsh-plugin-skin](https://github.com/hualidan42-beep/dsh-plugin-skin) · **dsh:** 0.2.2-rc.1 · **Proof:** [client.js#--dsw-tokens](https://github.com/hualidan42-beep/dsh-plugin-skin/blob/HEAD/client.js)
+
+### [dsh-prism-theme-knightwb](https://github.com/Knight-wb/dsh-prism-theme)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-prism-theme-knightwb&scheme=dark"><img src="https://raw.githubusercontent.com/Knight-wb/dsh-prism-theme/HEAD/docs/images/hero-dark.png" width="360" alt="dsh-prism-theme-knightwb preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-prism-theme-knightwb&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+Pure optical visual theme for DeepSeek Harness: four light/dark palettes, ASCII ripple matrix, horizon aurora, prism rim glow, flowing crystal effort slider, hero glow & hover glitch, and draggable floating toggle. · 棱镜主题：纯光学主题插件（不含桌宠）。
+
+```sh
+dsh plugin --profile web add github:Knight-wb/dsh-prism-theme
+```
+
+**Repo:** [Knight-wb/dsh-prism-theme](https://github.com/Knight-wb/dsh-prism-theme) · **dsh:** 0.4.0-rc.1 · **Proof:** [lib/client.js#--dsw-tokens](https://github.com/Knight-wb/dsh-prism-theme/blob/HEAD/lib/client.js)
 
 ### [dsh-shuguang-skin](https://github.com/Glazyon/dsh-shuguang-skin)
 
