@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "themes": [
     {
       "name": "ai-wallpaper-bridge",
@@ -2011,7 +2011,7 @@
     },
     {
       "name": "dsh-blue-whale-maid",
-      "repo": "yuxino/dsh-blue-whale-maid",
+      "repo": "yutoys/dsh-blue-whale-maid",
       "npm": "dsh-blue-whale-maid",
       "official": false,
       "kind": "skin",
@@ -2317,6 +2317,20 @@
       "description": "Appearance skin pack for the DeepSeek Harness Web GUI: Nord, Gruvbox, Solarized, Dracula, and Tokyo Night, each with light and dark variants.",
       "license": "MIT",
       "preview": "https://raw.githubusercontent.com/heiyouhu/dsh-themes/main/assets/previews/nord-dark.png"
+    },
+    {
+      "name": "dsh-claude-atelier",
+      "repo": "haijiaoshoull/dsh-claude-atelier",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "src/tokens.json#--dsw-tokens",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "Claude Opus Desktop — an unofficial Claude Desktop new-look skin for DeepSeek Harness, with warm-paper and charcoal themes, display-only Opus 5.6 aliases, a Chinese/English switch inside the account popover, a native plugin details page, and an optional local one-click upgrade.",
+      "preview": "https://raw.githubusercontent.com/haijiaoshoull/dsh-claude-atelier/HEAD/docs/screenshots/landing-light-en.png"
     },
     {
       "name": "dsh-claude-code-desktop-theme",
@@ -3660,6 +3674,19 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "description": "DSH插件：可添加壁纸、图片、GIF，自定义并保存UI配色方案（零运行时依赖）",
       "preview": "https://raw.githubusercontent.com/Chang-An2002/dsh-diy-skin/HEAD/preview/art/meme.webp"
+    },
+    {
+      "name": "dsh-diy-theme",
+      "repo": "dzGe-123/dsh-diy-theme",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "A do-it-yourself theme studio for DeepSeek Harness: light/dark palettes, an aurora ribbon, and custom branding for the sidebar and the new-conversation screen."
     },
     {
       "name": "dsh-doraemon-theme",
@@ -10645,6 +10672,20 @@
       "license": "MIT"
     },
     {
+      "name": "dsh-theme-cyberpunk-hunwenpi",
+      "repo": "hunwenpinghao/dsh-theme-cyberpunk",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "cyberpunk.css#--dsw-tokens",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "DSH // NEON GRID — a cyberpunk skin for the DeepSeek Harness Web GUI, loaded as a web-profile plugin.",
+      "preview": "https://raw.githubusercontent.com/hunwenpinghao/dsh-theme-cyberpunk/HEAD/screenshots/boot.png"
+    },
+    {
       "name": "dsh-theme-cyberpunk2077",
       "repo": "Tommy00748/dsh-theme-cyberpunk2077",
       "official": false,
@@ -10673,7 +10714,7 @@
     },
     {
       "name": "dsh-theme-cyrene",
-      "repo": "Linxi-1105/dsh-theme-cyrene",
+      "repo": "Philia-ripple/dsh-theme-cyrene",
       "official": false,
       "kind": "skin",
       "category": "tokens",
@@ -10682,19 +10723,6 @@
       "added": "2026-11-07",
       "lastVerified": "2026-11-07",
       "verifiedAgainst": "0.2.2-rc.1",
-      "description": "「昔涟印象」主题包：为 DeepSeek Harness Web 界面提供月白 / 潮汐 / 夜阑三套配色、可选的开屏动画、侧栏品牌位、对话线稿水印和热切换面板。"
-    },
-    {
-      "name": "dsh-theme-cyrene-philiari",
-      "repo": "Philia-ripple/dsh-theme-cyrene",
-      "official": false,
-      "kind": "skin",
-      "category": "tokens",
-      "status": "verified",
-      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
-      "added": "2026-12-27",
-      "lastVerified": "2026-12-27",
-      "verifiedAgainst": "0.4.0-rc.1",
       "description": "「昔涟印象」主题包：为 DeepSeek Harness Web 界面提供月白 / 潮汐 / 夜阑三套配色、可选的开屏动画、侧栏品牌位、对话线稿水印和热切换面板。"
     },
     {
@@ -12155,6 +12183,19 @@
       "description": "主题四合 —— DeepSeek Harness Web 界面的四套换肤皮肤（樱风 / 褐东风 / 潮汐 / 月壤），纯令牌覆盖，不改宿主源码"
     },
     {
+      "name": "dsh-theme-rainglow",
+      "repo": "yasin0324/dsh-theme-rainglow",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "All 325 Rainglow color themes for DeepSeek Harness: a searchable Settings picker, persisted selection, light/dark/contrast variants, and a hand-tuned Heroku Light."
+    },
+    {
       "name": "dsh-theme-redshift",
       "repo": "ywxtxws/dsh-theme-redshift",
       "official": false,
@@ -12420,6 +12461,19 @@
       "description": "A Stardew Valley themed client plugin for the DeepSeek Harness web surface. Non-commercial fan theme."
     },
     {
+      "name": "dsh-theme-stellar-dawn",
+      "repo": "telek-127640/dsh-theme-stellar-dawn",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "星环晨曦 · Stellar Dawn — ringed planet and frosted glass for DeepSeek Harness"
+    },
+    {
       "name": "dsh-theme-strinova",
       "repo": "nizihan29/dsh-theme-strinova",
       "official": false,
@@ -12614,6 +12668,19 @@
       "lastVerified": "2026-09-04",
       "verifiedAgainst": "0.1.1-rc.2",
       "description": "DSH Synthwave theme plugin: neon glow hover/focus, translucent panels over image/video background, configurable blur, fontScale root font-size."
+    },
+    {
+      "name": "dsh-theme-synthwave-yasin032",
+      "repo": "yasin0324/dsh-theme-synthwave",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "Six Synthwave dark themes for DeepSeek Harness: Synthwave x Fluoromachine, SynthWave '84, SynthWave '84 Blues, Synthwave x Fluoromachine & epic animations, plus two Neon Glow variants."
     },
     {
       "name": "dsh-theme-taffy",
@@ -14919,6 +14986,20 @@
       "license": "MIT"
     },
     {
+      "name": "dsh-whale-skin",
+      "repo": "yonezukenish-alt/dsh-whale-skin",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "client.js#--dsw-tokens",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "Custom wallpaper and chat composer skin for DeepSeek Harness with six presets, separate wallpaper and composer opacity/blur controls, and clean typography.",
+      "preview": "https://raw.githubusercontent.com/yonezukenish-alt/dsh-whale-skin/HEAD/docs/preview.webp"
+    },
+    {
       "name": "dsh-whale-theme",
       "repo": "DaYangtuo247/dsh-whale-theme",
       "official": false,
@@ -15616,6 +15697,19 @@
       "previewCss": "https://raw.githubusercontent.com/Bonny0430/kaori-theme/main/kaori-kitten-v3.css"
     },
     {
+      "name": "kurisu-dsh-skin-macos",
+      "repo": "hentai-joshu/kurisu-dsh-skin-macos",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "package.json#dsh.client.inject.@deepseek-ai/dsh-client-ui-theme",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "Makise Kurisu (Amadeus) skin for DeepSeek Harness — macOS/Linux port with night-blue translucent surfaces, tie-crimson accents, four switchable Kurisu wallpapers, a five-step wallpaper-density control, and a custom wallpaper picker. 牧濑红莉栖主题 DSH 皮肤（macOS 适配版）。"
+    },
+    {
       "name": "langfont-client",
       "repo": "eric05041227-design/langfont-client",
       "official": false,
@@ -15996,6 +16090,20 @@
       "lastVerified": "2026-11-07",
       "verifiedAgainst": "0.2.2-rc.1",
       "description": "Sakura-afternoon (樱色午后) skin for the DSH Web UI: pastel sakura palettes for both light and dark themes, a falling-petal overlay with a soft vignette, a header petal toggle and a General-settings master switch."
+    },
+    {
+      "name": "shittim-chest-themes",
+      "repo": "LLYSH-HANNARI/shittim-chest-themes",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "adapters/dsh/styles/shittim-chest.css#--dsw-tokens",
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "《蔚蓝档案》什亭之匣多端本地主题美化（支持 Antigravity / ChatGPT Codex / DeepSeek Harness）| Blue Archive Shittim Chest themes, boot animation & cursor FX.",
+      "preview": "https://raw.githubusercontent.com/LLYSH-HANNARI/shittim-chest-themes/HEAD/previews/dsh-day.png"
     },
     {
       "name": "shuimo-skin",
