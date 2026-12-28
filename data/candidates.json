@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "candidates": [
     {
       "repo": "10086ggqq/dsh_theme_Minecraft",
@@ -296,7 +296,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 39,
+      "stars": 38,
       "description": "DSH UI Skin Loader / DSH UI 皮肤加载器",
       "discovered": "2026-10-17",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
@@ -1095,6 +1095,16 @@
       "stars": 1,
       "description": "豆包主题 — DeepSeek Harness Web 客户端主题插件。",
       "discovered": "2026-09-28",
+      "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
+    },
+    {
+      "repo": "zeki520/dsh-wallpaper-engine-jingjing",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Jingjing immersive companion extension for DSH Wallpaper Engine · 鲸鲸沉浸互动扩展",
+      "discovered": "2026-12-28",
       "note": "installs into dsh (package.json#dsh.bundle) but nothing in the tree restyles it"
     },
     {
