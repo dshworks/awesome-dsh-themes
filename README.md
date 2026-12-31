@@ -13372,12 +13372,12 @@ dsh plugin --profile web add github:EachSheep/dsh-mario-pixel-skin
 Session-powered Matrix code rain for DeepSeek Harness Desktop and Web, with original rain motion, color and intensity during normal use, native typography and controls, and masks that keep text clear.
 
 ```sh
-dsh plugin --profile web add github:emeryxu1-blip/dsh-matrix-skin#v0.3.1
+dsh plugin --profile web add -w github:emeryxu1-blip/dsh-matrix-skin#v0.3.4
 ```
 
 **Repo:** [emeryxu1-blip/dsh-matrix-skin](https://github.com/emeryxu1-blip/dsh-matrix-skin) · **License:** MIT · **dsh:** 0.2.2-rc.5 · **Proof:** [styles/matrix.css#--dsw-tokens](https://github.com/emeryxu1-blip/dsh-matrix-skin/blob/HEAD/styles/matrix.css)
 
-*Version 0.3.1 restores the original rain renderer across normal use with content masks for readability. Captures show actual DSH 0.2.2-rc.3 Web UI on macOS in an isolated fictional profile. Desktop and Web keep separate plugin installations; on Desktop, open Plugins → Add plugin and enter github:emeryxu1-blip/dsh-matrix-skin#v0.3.1.*
+*v0.3.4 fixes a check that could hide Matrix after a DSH upgrade. The preview shows Matrix v0.3.1 in DSH Web 0.2.2-rc.3 on macOS with fictional messages. Install separately in Web and Desktop. In Desktop, use Plugins → Add plugin with github:emeryxu1-blip/dsh-matrix-skin#v0.3.4.*
 
 ### [dsh-matrix-skin-nicecx](https://github.com/nicecx/dsh-matrix-skin)
 
