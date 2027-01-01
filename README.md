@@ -8,7 +8,7 @@
   <img src="docs/assets/banner.svg" alt="A whale diving through a bioluminescent sea of dsh themes" width="800">
 </p>
 
-A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1215 entries, 36 with live in-browser previews, 1169 verified against a dsh release.
+A curated list of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) themes and `--dsw-*` token skins — 1216 entries, 36 with live in-browser previews, 1170 verified against a dsh release.
 
 **[Open the live gallery](https://dsh.works/awesome-dsh-themes/)** — wild whales, token seas, and a little ❤️. Welcome.
 
@@ -1422,6 +1422,20 @@ dsh plugin --profile web add github:starslittle/dsh-blue-whale
 ```
 
 **Repo:** [starslittle/dsh-blue-whale](https://github.com/starslittle/dsh-blue-whale) · **License:** MIT · **Package:** [`dsh-blue-whale`](https://www.npmjs.com/package/dsh-blue-whale) · **dsh:** 0.1.0-rc.6 · **Proof:** [package.json#peerDependencies.@deepseek-ai/dsh-client-ui-theme](https://github.com/starslittle/dsh-blue-whale/blob/HEAD/package.json)
+
+### [dsh-bluearchive-shittim-chest](https://github.com/2980325744/dsh-BlueArchive-Shittim-Chest)
+
+<a href="https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-bluearchive-shittim-chest&scheme=dark"><img src="https://raw.githubusercontent.com/2980325744/dsh-BlueArchive-Shittim-Chest/HEAD/src/preview/day.png" width="360" alt="dsh-bluearchive-shittim-chest preview"></a>
+
+**[Live preview](https://dsh.works/awesome-dsh-themes/preview.html?theme=dsh-bluearchive-shittim-chest&scheme=dark)** — full-page dsh web chrome (0.1.0-rc.6 hashed classes + `--dsw-*` tokens).
+
+碧蓝档案·什亭之匣 (Blue Archive: Shittim Chest) for DSH on Windows. The classroom changes with the time of day. Click Arona or Plana for character animations and Japanese voice lines.
+
+```sh
+dsh plugin --profile desktop add dsh-bluearchive-shittim-chest
+```
+
+**Repo:** [2980325744/dsh-BlueArchive-Shittim-Chest](https://github.com/2980325744/dsh-BlueArchive-Shittim-Chest) · **Package:** [`dsh-bluearchive-shittim-chest`](https://www.npmjs.com/package/dsh-bluearchive-shittim-chest) · **dsh:** 0.4.0-rc.1 · **Proof:** [src/theme.css#--dsw-tokens](https://github.com/2980325744/dsh-BlueArchive-Shittim-Chest/blob/HEAD/src/theme.css)
 
 ### [dsh-bluearchive-theme](https://github.com/VanillaNahida/dsh-bluearchive-theme)
 

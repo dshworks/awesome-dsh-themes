@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "themes": [
     {
       "name": "ai-wallpaper-bridge",
@@ -2024,6 +2024,22 @@
       "description": "A desktop pixel pet for the DeepSeek Harness web GUI.",
       "license": "MIT",
       "preview": "https://raw.githubusercontent.com/yuxino/dsh-blue-whale-maid/HEAD/assets/spritesheet.webp"
+    },
+    {
+      "name": "dsh-bluearchive-shittim-chest",
+      "repo": "2980325744/dsh-BlueArchive-Shittim-Chest",
+      "official": false,
+      "kind": "skin",
+      "category": "tokens",
+      "status": "verified",
+      "evidence": "src/theme.css#--dsw-tokens",
+      "added": "2027-01-01",
+      "lastVerified": "2027-01-01",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "description": "碧蓝档案·什亭之匣 (Blue Archive: Shittim Chest) for DSH on Windows. The classroom changes with the time of day. Click Arona or Plana for character animations and Japanese voice lines.",
+      "preview": "https://raw.githubusercontent.com/2980325744/dsh-BlueArchive-Shittim-Chest/HEAD/src/preview/day.png",
+      "npm": "dsh-bluearchive-shittim-chest",
+      "install": "dsh plugin --profile desktop add dsh-bluearchive-shittim-chest"
     },
     {
       "name": "dsh-bluearchive-theme",

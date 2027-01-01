@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28",
-  "themes": 1215,
-  "preview": 358,
+  "updated": "2027-01-01",
+  "themes": 1216,
+  "preview": 359,
   "previewCss": 36,
   "verifiedAgainst": "0.1.1-rc.2",
   "verifiedSpread": [
@@ -38,16 +38,16 @@
       "count": 79
     },
     {
+      "version": "0.4.0-rc.1",
+      "count": 26
+    },
+    {
       "version": "0.1.7-rc.2",
       "count": 26
     },
     {
       "version": "0.1.0-rc.8",
       "count": 26
-    },
-    {
-      "version": "0.4.0-rc.1",
-      "count": 25
     },
     {
       "version": "0.1.0-rc.7",
